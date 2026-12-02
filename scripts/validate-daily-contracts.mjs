@@ -39,7 +39,7 @@ for (const node of expectedNodes) {
       return JSON.parse(await fs.readFile(path.join(path.dirname(entry.file), 'contract.json'), 'utf8'))
     }))
     const comparison = compareContracts(contracts[0], contracts[1])
-    if (!comparison.matches) failures.push(`node-${node}: candidate and npm latest contracts differ (${comparison.candidate} != ${comparison.latest})`)
+    if (!comparison.matches) failures.push(formatContractFailure(node, comparison))
   }
 }
 
@@ -74,4 +74,17 @@ async function findFiles(directory) {
     }
   }
   return found
+}
+
+function formatContractFailure(node, comparison) {
+  const packageDifferences = comparison.differences.normalizedPackage
+    .slice(0, 12)
+    .map(difference => `${difference.key}=${JSON.stringify(difference.candidate)} != ${JSON.stringify(difference.latest)}`)
+  const fileDifferences = comparison.differences.sourceFiles
+    .slice(0, 12)
+    .map(difference => difference.path)
+  const details = []
+  if (packageDifferences.length > 0) details.push(`package fields: ${packageDifferences.join(', ')}`)
+  if (fileDifferences.length > 0) details.push(`files: ${fileDifferences.join(', ')}`)
+  return `node-${node}: candidate and npm latest contracts differ (${comparison.candidate} != ${comparison.latest})${details.length > 0 ? `; ${details.join('; ')}` : ''}`
 }

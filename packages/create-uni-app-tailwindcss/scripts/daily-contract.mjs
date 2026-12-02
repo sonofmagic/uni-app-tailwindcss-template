@@ -17,9 +17,44 @@ export function resolveSources(requested = 'all') {
 export function compareContracts(candidate, latest) {
   return {
     candidate: candidate.fingerprint,
+    differences: {
+      normalizedPackage: compareRecords(candidate.normalizedPackage, latest.normalizedPackage),
+      sourceFiles: compareSourceFiles(candidate.sourceFiles, latest.sourceFiles),
+    },
     latest: latest.fingerprint,
     matches: candidate.fingerprint === latest.fingerprint,
   }
+}
+
+function compareRecords(candidate = {}, latest = {}) {
+  const values = flattenRecords(candidate)
+  const latestValues = flattenRecords(latest)
+  return [...new Set([...values.keys(), ...latestValues.keys()])]
+    .sort()
+    .filter(key => JSON.stringify(values.get(key)) !== JSON.stringify(latestValues.get(key)))
+    .map(key => ({ key, candidate: values.get(key), latest: latestValues.get(key) }))
+}
+
+function flattenRecords(records) {
+  const values = new Map()
+  for (const [section, value] of Object.entries(records)) {
+    if (value && typeof value === 'object' && !Array.isArray(value)) {
+      for (const [name, nestedValue] of Object.entries(value)) values.set(`${section}.${name}`, nestedValue)
+    }
+    else {
+      values.set(section, value)
+    }
+  }
+  return values
+}
+
+function compareSourceFiles(candidate = [], latest = []) {
+  const candidateFiles = new Map(candidate.map(file => [file.path, file.sha256]))
+  const latestFiles = new Map(latest.map(file => [file.path, file.sha256]))
+  return [...new Set([...candidateFiles.keys(), ...latestFiles.keys()])]
+    .sort()
+    .filter(file => candidateFiles.get(file) !== latestFiles.get(file))
+    .map(file => ({ path: file, candidate: candidateFiles.get(file), latest: latestFiles.get(file) }))
 }
 
 export function aggregateStatus(statuses) {

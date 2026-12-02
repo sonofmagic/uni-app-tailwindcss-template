@@ -38,11 +38,17 @@
 | App、微信、支付宝、头条 artifact HMR | PASS |
 | H5 浏览器 HMR、微信真实运行时 HMR | PASS |
 | iOS App HMR | PASS，使用已运行的 iPhone 17 Pro / iOS 26.5 模拟器 |
-| Android App HMR | BLOCKED，没有在线 Android 设备 |
+| Android App HMR | PASS，后续使用新建的 Android 15 / API 35 AVD 验证 |
 | 支付宝、头条真实运行时 | BLOCKED，需要厂商 IDE 人工运行；构建和 artifact HMR 已通过 |
 | 最终多端预检 | BLOCKED 汇总；H5、iOS、微信 PASS，Android、支付宝、头条 BLOCKED |
 
 候选包和 npm latest 生成项目生命周期都在 Node `22.23.4` 与 `24.22.3` 下完成。四组来源/Node 组合各自的 5 项 Playwright 生命周期测试均通过，覆盖生成卫生、安装、H5 桌面/移动、H5 HMR、四端产物 HMR、五端构建及部署产物。候选与 npm latest 的合同指纹比较按现有合同返回 FAIL，因为候选包尚未发布。
+
+## Android follow-up
+
+后续创建 AVD `UniAppTailwindcssApi35`，使用 Android 15 / API 35、Google APIs ARM64 和 Pixel 5 profile。首次运行停在 HBuilder 调试基座的电话权限弹窗，测试仅在该新 AVD 上授予 `READ_PHONE_STATE` 和 `CALL_PHONE` 后重跑通过。断言确认更新前后的颜色、圆角、页面尺寸与样式资源，App 进程保持不变且无运行时错误。
+
+测试报告、设备截图和日志位于 `packages/template/.hmr-artifacts/android-emulator-2026-12-02/retry/`。测试结束后关闭本次启动的 `emulator-5558`，保留 AVD 配置供后续复用；既有 `emulator-5556` 保持运行。该 AVD 关机时最终预检仍会把 Android 标为 `BLOCKED`，启动它后可用 `--device-id emulator-5558` 指定测试目标。
 
 ```text
 candidate  d0c003e37605c41e9f35387e1cfa7a0c7ff0409892188ad848283e171a9a4076

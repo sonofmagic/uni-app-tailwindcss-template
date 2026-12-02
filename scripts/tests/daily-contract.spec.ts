@@ -21,7 +21,36 @@ describe('daily user journey contract', () => {
   it('compares normalized generated-project fingerprints', () => {
     expect(compareContracts({ fingerprint: 'same' }, { fingerprint: 'same' }).matches).toBe(true)
     expect(compareContracts({ fingerprint: 'candidate' }, { fingerprint: 'latest' })).toEqual({
-      candidate: 'candidate', latest: 'latest', matches: false,
+      candidate: 'candidate',
+      differences: { normalizedPackage: [], sourceFiles: [] },
+      latest: 'latest',
+      matches: false,
+    })
+  })
+
+  it('reports normalized package and source file differences', () => {
+    expect(compareContracts(
+      {
+        fingerprint: 'candidate',
+        normalizedPackage: { dependencies: { vue: '3.4.21' }, packageManager: 'pnpm@12.25.1' },
+        sourceFiles: [{ path: 'README.md', sha256: 'candidate' }],
+      },
+      {
+        fingerprint: 'latest',
+        normalizedPackage: { dependencies: { vue: '3.5.0' }, packageManager: 'pnpm@12.14.0' },
+        sourceFiles: [{ path: 'README.md', sha256: 'latest' }, { path: 'src/extra.ts', sha256: 'extra' }],
+      },
+    )).toMatchObject({
+      differences: {
+        normalizedPackage: [
+          { key: 'dependencies.vue', candidate: '3.4.21', latest: '3.5.0' },
+          { key: 'packageManager', candidate: 'pnpm@12.25.1', latest: 'pnpm@12.14.0' },
+        ],
+        sourceFiles: [
+          { path: 'README.md', candidate: 'candidate', latest: 'latest' },
+          { path: 'src/extra.ts', latest: 'extra' },
+        ],
+      },
     })
   })
 

@@ -7,6 +7,7 @@ import path from 'node:path'
 import process from 'node:process'
 import { fileURLToPath } from 'node:url'
 import { compareContracts, resolveSources, supportedSources } from './daily-contract.mjs'
+import { resolvePublishedPackage } from './npm-registry.mjs'
 
 const packageRoot = fileURLToPath(new URL('../', import.meta.url))
 const repoRoot = path.resolve(packageRoot, '../..')
@@ -15,6 +16,7 @@ const requestedSource = args.source ?? 'all'
 const sources = resolveSources(requestedSource)
 const reportBase = path.resolve(repoRoot, args['report-dir'] ?? 'packages/template/.hmr-artifacts/user-journey')
 const temporaryRoot = await mkdtemp(path.join(tmpdir(), 'uni-app-tailwindcss-user-'))
+const packageManifest = JSON.parse(await fs.readFile(path.join(packageRoot, 'package.json'), 'utf8'))
 const activeChildren = new Set()
 const results = []
 let contractComparison
@@ -40,11 +42,16 @@ try {
     await fs.mkdir(reportRoot, { recursive: true })
     const startedAt = Date.now()
     try {
-      await scaffold(source, sourceRoot, projectRoot)
-      const contract = await createContract(projectRoot, source)
+      const packageEvidence = await scaffold(source, sourceRoot, projectRoot)
+      const contract = await createContract(projectRoot, source, packageEvidence)
       await fs.writeFile(path.join(reportRoot, 'contract.json'), `${JSON.stringify(contract, null, 2)}\n`)
       const result = await runPlaywright(source, projectRoot, reportRoot)
-      results.push({ source, status: result.code === 0 ? 'PASS' : 'FAIL', durationMs: Date.now() - startedAt })
+      results.push({
+        durationMs: Date.now() - startedAt,
+        package: packageEvidence,
+        source,
+        status: result.code === 0 ? 'PASS' : 'FAIL',
+      })
     }
     catch (error) {
       results.push({ source, status: 'FAIL', durationMs: Date.now() - startedAt, error: error instanceof Error ? error.message : String(error) })
@@ -77,9 +84,29 @@ process.exitCode = interruptedSignal
 
 async function scaffold(source, sourceRoot, projectRoot) {
   let launcher
+  let packageEvidence
   if (source === 'latest') {
+    const packagePath = path.join(sourceRoot, `${packageManifest.name}-${packageManifest.version}.tgz`)
+    const published = await resolvePublishedPackage({
+      expectedVersion: packageManifest.version,
+      packageName: packageManifest.name,
+      onAttempt: attempt => {
+        if (attempt.status === 'retry') {
+          process.stderr.write(`[daily-e2e] npm latest retry ${attempt.attempt}: ${attempt.error}\n`)
+        }
+      },
+    })
+    await fs.writeFile(packagePath, published.tarball)
+    packageEvidence = {
+      attempt: published.attempt,
+      integrity: published.integrity,
+      packageName: published.packageName,
+      tarballUrl: published.tarballUrl,
+      version: published.version,
+      waitedMs: published.waitedMs,
+    }
     launcher = (target, options = [], rejectOnFailure = true, input) => run('pnpm', [
-      'create', 'uni-app-tailwindcss@latest', target, ...options,
+      'dlx', packagePath, target, ...options,
     ], sourceRoot, {}, rejectOnFailure, input)
   }
   else {
@@ -88,6 +115,11 @@ async function scaffold(source, sourceRoot, projectRoot) {
     await run('pnpm', ['pack', '--pack-destination', packRoot], packageRoot)
     const tarballs = (await fs.readdir(packRoot)).filter(file => file.endsWith('.tgz'))
     if (tarballs.length !== 1) throw new Error(`Expected one candidate tarball, found ${tarballs.length}`)
+    packageEvidence = {
+      packageName: packageManifest.name,
+      source: 'candidate',
+      version: packageManifest.version,
+    }
     launcher = (target, options = [], rejectOnFailure = true, input) => run('pnpm', [
       'dlx', path.join(packRoot, tarballs[0]), target, ...options,
     ], sourceRoot, {}, rejectOnFailure, input)
@@ -112,9 +144,11 @@ async function scaffold(source, sourceRoot, projectRoot) {
   if (existing.code !== 0 || await fs.readFile(marker, 'utf8') !== 'keep\n') {
     throw new Error('Existing directory was overwritten without confirmation')
   }
+
+  return packageEvidence
 }
 
-async function createContract(projectRoot, source) {
+async function createContract(projectRoot, source, packageEvidence) {
   const files = await listFiles(projectRoot)
   const pkg = JSON.parse(await fs.readFile(path.join(projectRoot, 'package.json'), 'utf8'))
   const normalizedPackage = {
@@ -131,7 +165,7 @@ async function createContract(projectRoot, source) {
   const fingerprint = createHash('sha256')
     .update(JSON.stringify({ normalizedPackage, sourceFiles }))
     .digest('hex')
-  return { fingerprint, node: process.version, normalizedPackage, source, sourceFiles }
+  return { fingerprint, node: process.version, normalizedPackage, package: packageEvidence, source, sourceFiles }
 }
 
 async function compareSourceContracts() {

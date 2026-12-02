@@ -13,6 +13,7 @@ allowBuilds:
 minimumReleaseAge: 0
 
 overrides:
+  proxy-addr: 2.0.8
   '@intlify/core-base': 9.14.5
   '@intlify/message-resolver': 9.1.11
   # oxfmt pins an affected tinypool patch; keep its worker API on the same minor.

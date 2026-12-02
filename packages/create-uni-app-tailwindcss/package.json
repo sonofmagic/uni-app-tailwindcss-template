@@ -49,8 +49,8 @@
     "prompts": "^2.4.2"
   },
   "devDependencies": {
-    "@playwright/test": "^1.65.0",
-    "@types/node": "^26.6.6",
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
     "@types/prompts": "^2.4.9",
     "tsdown": "^0.23.7",
     "typescript": "^7.0.2"

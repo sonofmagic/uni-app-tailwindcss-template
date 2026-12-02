@@ -1,7 +1,7 @@
 {
   "name": "uni-app-tailwindcss-template",
   "private": true,
-  "packageManager": "pnpm@12.18.0",
+  "packageManager": "pnpm@12.25.1",
   "author": "ice breaker <hi@sonofmagic.top>",
   "license": "MIT",
   "repository": {
@@ -63,13 +63,13 @@
     "repo:doctor": "repo doctor"
   },
   "devDependencies": {
-    "@playwright/test": "^1.65.0",
+    "@playwright/test": "^1.65.2",
     "jsonc-parser": "^3.3.1",
-    "playwright": "^1.65.0",
+    "playwright": "^1.65.2",
     "pngjs": "^7.0.0",
-    "repoctl": "6.5.4",
+    "repoctl": "6.6.12",
     "semver": "^7.8.6",
-    "vitest": "5.1.0",
-    "wrangler": "^4.160.1"
+    "vitest": "5.1.2",
+    "wrangler": "^4.170.0"
   }
 }

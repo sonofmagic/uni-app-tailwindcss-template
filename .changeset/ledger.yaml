@@ -38,3 +38,7 @@ create-uni-app-tailwindcss@0.2.0:
   dir: packages/create-uni-app-tailwindcss
   intents:
     - young-frogs-deliver
+create-uni-app-tailwindcss@0.3.0:
+  dir: packages/create-uni-app-tailwindcss
+  intents:
+    - giant-icons-push

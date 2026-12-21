@@ -366,7 +366,7 @@ importers:
         version: 7.0.2
       unplugin-auto-import:
         specifier: ^21.1.0
-        version: 21.1.0(esbuild@0.28.2)(oxc-parser@0.160.0)(rolldown@1.3.2)(rollup@4.14.3)(vite@5.2.8(@types/node@26.6.11)(lightningcss@1.33.0)(sass@1.108.2)(terser@5.51.2))
+        version: 21.1.0(esbuild@0.28.2)(oxc-parser@0.162.0)(rolldown@1.3.2)(rollup@4.14.3)(vite@5.2.8(@types/node@26.6.11)(lightningcss@1.33.0)(sass@1.108.2)(terser@5.51.2))
       vite:
         specifier: 5.2.8
         version: 5.2.8(@types/node@26.6.11)(lightningcss@1.33.0)(sass@1.108.2)(terser@5.51.2)
@@ -374,8 +374,8 @@ importers:
         specifier: ^6.4.7
         version: 6.4.7(@types/node@26.6.11)
       weapp-tailwindcss:
-        specifier: ^5.8.0
-        version: 5.8.0(@oxc-project/types@0.158.0)(jiti@2.7.0)(lightningcss@1.33.0)(rolldown@1.3.2)(supports-color@10.2.2)(tailwindcss@4.3.5)(vite@5.2.8(@types/node@26.6.11)(lightningcss@1.33.0)(sass@1.108.2)(terser@5.51.2))
+        specifier: ^5.8.2
+        version: 5.8.2(@oxc-project/types@0.162.0)(jiti@2.7.0)(lightningcss@1.33.0)(rolldown@1.3.2)(supports-color@10.2.2)(tailwindcss@4.3.5)(vite@5.2.8(@types/node@26.6.11)(lightningcss@1.33.0)(sass@1.108.2)(terser@5.51.2))
 
 packages:
 
@@ -2948,124 +2948,124 @@ packages:
     resolution: {integrity: sha512-XRO0zi2NIUKq2lUk3T1ecFSld1fMWRKE6naRFGkgkdeosx7IslyUKNv5Dcb5PJTja9tHJoFu0v/7yEpAkrkrTg==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=24}
 
-  '@oxc-parser/binding-android-arm-eabi@0.160.0':
-    resolution: {integrity: sha512-IGhHufQ5uRhivrpzCcUJ92Mj4kYyFVhghaWk9hgZP/b+7WxdzdhFqBbH+PwEcfssDdIW10YHXcFvWib3kMX4Zg==}
+  '@oxc-parser/binding-android-arm-eabi@0.162.0':
+    resolution: {integrity: sha512-zQPzW27l3cG4C35bgQRErvfJnpeeO3A0Aj8raXQMH7619SS+Wjlg+m3hB2QQXGPrGP+ea3ZyAI9YLwXcwP3aBA==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm]
     os: [android]
 
-  '@oxc-parser/binding-android-arm64@0.160.0':
-    resolution: {integrity: sha512-VxqVDFdTJG/QrJJ5pc/JIocKExtxCGcKf9qBsjIMS2VymVnHNdDu58d35pkgxIMFhxJ92YD79+66SBv86GXfCw==}
+  '@oxc-parser/binding-android-arm64@0.162.0':
+    resolution: {integrity: sha512-SPy8pD3va+FvmXuyBv/KDN/KJ/5lx4OsVeR29WocSgoasXTnMNNEs/6Qga+kbmjLiI+PxJE+4tsc6f1/eI4NBg==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [android]
 
-  '@oxc-parser/binding-darwin-arm64@0.160.0':
-    resolution: {integrity: sha512-W5ULJkX2YAZAi6h2gkWCZCq1Ws5ZTIejBXjQP3tdf/UOeJaNQes4Vo5659/szYrFoBTef+WWcOU4HaY3TT4OYQ==}
+  '@oxc-parser/binding-darwin-arm64@0.162.0':
+    resolution: {integrity: sha512-gUcP8eunHV2jJ1qJ2iNMmSUTq2NhBLYiErhRLzHUv0bFg0FxWjRr3LvcewO5a9DskSD+3VL5Om2FUUycX2Yjjw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [darwin]
 
-  '@oxc-parser/binding-darwin-x64@0.160.0':
-    resolution: {integrity: sha512-NNV6qakT/DX8SLqpe/gJ2ab2yDVJ+y6DKdJrbyTAdkpMjTP1KljiUxtAwoKVlHVPqfGMFPpSHIU9yL3FAWG/3w==}
+  '@oxc-parser/binding-darwin-x64@0.162.0':
+    resolution: {integrity: sha512-bTvQIVZ7TucWmdJbIYbEITSkguopZvdJw/JttzAX1Rxu2/YOxmwW3gnT03p3hlz02603Lld829RmEFbW9uXgWQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [darwin]
 
-  '@oxc-parser/binding-freebsd-x64@0.160.0':
-    resolution: {integrity: sha512-P1Ay7bTnFJarHefoBOOrzZ8ynRluk0w92p/+PwkAYgg38Fh5Z2eQN2slzYqODyNQRDd2YrdecLV038V6KmqfXw==}
+  '@oxc-parser/binding-freebsd-x64@0.162.0':
+    resolution: {integrity: sha512-p2F0MoN+s93VuQeUO1E2NcwhjWyuHSSM7v5F1+pqOePLXj3M24FJvptckhP1H14hSBj+FLWJbrKx+mx0S//cQA==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [freebsd]
 
-  '@oxc-parser/binding-linux-arm-gnueabihf@0.160.0':
-    resolution: {integrity: sha512-jw16rzFMeyaGRTVoHTiKAe5qHa6T5v54GX0TGoAvbEskN+hQcK0pZQ+pi5n3yGZ7b1+vTF2eBuqQP98mgcd6XA==}
+  '@oxc-parser/binding-linux-arm-gnueabihf@0.162.0':
+    resolution: {integrity: sha512-9PvEejW0r1J+AWX8Vs1sKdBMbz13W0MIEYzip0hMnJ3ZcvKkU73r70NrC7PowiELT1jlvEssHI56brapPVQOqQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm]
     os: [linux]
 
-  '@oxc-parser/binding-linux-arm-musleabihf@0.160.0':
-    resolution: {integrity: sha512-B55bnJn8XMC8NDBbEsL6Za2ZuFx6RIG49GMSlHYfpIc2pWQ6sbJRwarP+iKXnPgpJ1N7wfOAotMp58NUYjzQaQ==}
+  '@oxc-parser/binding-linux-arm-musleabihf@0.162.0':
+    resolution: {integrity: sha512-UHuYTlZHzZoq7N+bL3f1sknw8JnF5tbNgzOIvr6rxlX6xCKo73R9vPedFfaGpeP4Pycmt4MrHYwBifbsObut/A==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm]
     os: [linux]
 
-  '@oxc-parser/binding-linux-arm64-gnu@0.160.0':
-    resolution: {integrity: sha512-YKVHxONDpWXTPfilLv2MKvaI7VbYnKHARr5wJ3KKKGk0OkauDc0tVFyZlKFwIy9+br46fh8AjTVCnz6+9gKxVA==}
+  '@oxc-parser/binding-linux-arm64-gnu@0.162.0':
+    resolution: {integrity: sha512-/PCrxa6cymN9yOLCxfrgK9uC56GhKwcsU02c6v1lgYT+XsPL4wTVSt9oW0dI4+9XAJIbllRY6c8zEmJutZ017w==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@oxc-parser/binding-linux-arm64-musl@0.160.0':
-    resolution: {integrity: sha512-uiVA0AemCVB3+oZ3JmjQCSEqiGIgl+o3+bLqORIfviJbyYlVUChoRh6cVbyyDG6zm4fW0RtQIdKq3fVYuNTA3Q==}
+  '@oxc-parser/binding-linux-arm64-musl@0.162.0':
+    resolution: {integrity: sha512-eCg2aFpQrzUsii1yRpLEOhnTOHPpHA7cmNcLmWZsdaYMNn8QN1rO+i1xD9AO9J28yIz3NOnSCjca9Rs9Olh8uw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@oxc-parser/binding-linux-ppc64-gnu@0.160.0':
-    resolution: {integrity: sha512-h/tr4lWGdRXs4rUktl84Z0CprQhdDlxN4D82/cCcoKr0Kb4TEIJriXZVqHPznp12/uBWcV+BiihUBPbeyZm1KQ==}
+  '@oxc-parser/binding-linux-ppc64-gnu@0.162.0':
+    resolution: {integrity: sha512-kVs7RCSB26PMta4vlAsWLwry42ba3zSIgK1EG9VGUlpftTDYAwyiAdtrstNuJQIk0SAY0Q+MyAB45yik4Nrijg==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [ppc64]
     os: [linux]
     libc: [glibc]
 
-  '@oxc-parser/binding-linux-riscv64-gnu@0.160.0':
-    resolution: {integrity: sha512-bA/Ba24KZYxorIUBHF2NbXM0OVY24xowGu4L0YBzpXhivt+ks1z8BT/c+BYGSfdFFqWrfNkC5TJjQGWdRkUHWQ==}
+  '@oxc-parser/binding-linux-riscv64-gnu@0.162.0':
+    resolution: {integrity: sha512-G5uoTDRZtQLvL8b2wbSDlQQP2oD26UJz5nNm3X8cdx80TSjgAGeaz+SJjQgwHNqn5LxskRqqXIA+qVXOxoQKpA==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [riscv64]
     os: [linux]
     libc: [glibc]
 
-  '@oxc-parser/binding-linux-riscv64-musl@0.160.0':
-    resolution: {integrity: sha512-1uI9RghjO7/JQzkL9M/EDnG0Egy5z4v3k5TCUbPESZVUawHEmC52MMnCLe7f2CjMtiLjsm879CnO2HkRtsECNA==}
+  '@oxc-parser/binding-linux-riscv64-musl@0.162.0':
+    resolution: {integrity: sha512-Px2tEtkEHMJ+dXWVnFVlR4olKWd/Y47gU062RUm6krG5ZmqaWPGi3zkz+BmD5InvV8tEhEPTqtpphHj5l5mkTg==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [riscv64]
     os: [linux]
     libc: [musl]
 
-  '@oxc-parser/binding-linux-s390x-gnu@0.160.0':
-    resolution: {integrity: sha512-1gaVKLXjT+UML8w8ypK93KUJurvUUmegqgQ/7qijDNpGCuogmTOIu0KgsYqL2hH//amY3AtfQhTTMlw9l363wA==}
+  '@oxc-parser/binding-linux-s390x-gnu@0.162.0':
+    resolution: {integrity: sha512-NNCW2bNXkvCawhYRXom+ysAcd0WCSnmJ2G1ubXqVQlUQaYw4UoCmiaRu8Xo2lr3nxknGKmL43oF6S+1XG9StpA==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [s390x]
     os: [linux]
     libc: [glibc]
 
-  '@oxc-parser/binding-linux-x64-gnu@0.160.0':
-    resolution: {integrity: sha512-v44/JCrzpIof2jAJwF9W1j9l7mZKEaKihd8vBECBaNyIPcOiO4dtkeGX51MxnGmrJbsltdvTJb60VXLyMyAD2w==}
+  '@oxc-parser/binding-linux-x64-gnu@0.162.0':
+    resolution: {integrity: sha512-PDETa6OyXtBy+OR5lJH/pXqEZPybK3m2z40vHQ6MPyK0axSa6+SSzfsvxmjAAYPrePn5gRXencCZY9aYhCINxA==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@oxc-parser/binding-linux-x64-musl@0.160.0':
-    resolution: {integrity: sha512-NOT9x+x27Aitn+z6PggidaeHiKOpbglRXwzcHg+3VqbMT7nv/C3fnXKeVESy4o0u3Yb3mEocwPrtzlT5O53JSA==}
+  '@oxc-parser/binding-linux-x64-musl@0.162.0':
+    resolution: {integrity: sha512-O9QVr+/47UajoPnVG6YJT9LjrDzTgwjDr6Xze8RQSkz9V1fRuCW8BzTJIV15wIWyGgB1xrgTtirK+ECYCZYlIg==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@oxc-parser/binding-openharmony-arm64@0.160.0':
-    resolution: {integrity: sha512-kXFdUqEkbB1E66dfqu7sk65w0CaDVp+uPeJ4eOacxBuVgKk/poy+b8/XpFfV443UNB8LUUvzgTzyWLxDQte2Dw==}
+  '@oxc-parser/binding-openharmony-arm64@0.162.0':
+    resolution: {integrity: sha512-XqNNENQ3onb5WkQmchSv6zvMMSne1PjWpCFfOYf+8KYgiaRSqWbo/h/8djZ9T5JwU+C6JxInJ33KgyY22/cP/g==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [openharmony]
 
-  '@oxc-parser/binding-win32-arm64-msvc@0.160.0':
-    resolution: {integrity: sha512-tzYHz6BOwmKCY2c8txeV06CkMzwEVQhFwug8OR75q2UVRMfksf9yD5UBjAeauPEiFhzNogg1RRyk8UZ0bjMXvg==}
+  '@oxc-parser/binding-win32-arm64-msvc@0.162.0':
+    resolution: {integrity: sha512-2Q01su/r/5GLelVShWdUYXP1oIRKA+PiHcQ9YegDJIj/R4GyRejyqunO0/fgdlFGUMx0XexMojQSA2T8UNHtZA==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [win32]
 
-  '@oxc-parser/binding-win32-ia32-msvc@0.160.0':
-    resolution: {integrity: sha512-vyYZ4gcWUPuPANDj66eBnZ7+CFzUU0pzX28a5armxejWxM7onM3awHkM4PB/al8eEZ3MH8l0AprX/1jXrfGh7Q==}
+  '@oxc-parser/binding-win32-ia32-msvc@0.162.0':
+    resolution: {integrity: sha512-P//y7jRf0k52hJJMuZXxwqjbbY6p//KfIGWTS7SAr7DSg/5z/8VXxbUi5dWyyVi2Cu7Mr/J71gaGJ7FIHICOzA==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [ia32]
     os: [win32]
 
-  '@oxc-parser/binding-win32-x64-msvc@0.160.0':
-    resolution: {integrity: sha512-KvENUAjmLfLBJBTF9yQ2wb5/DH41+FPM45oM7NMTgW0R3kN49NUj314SaDqqqkba+4cNTBt8NA2Ux5dekZB68w==}
+  '@oxc-parser/binding-win32-x64-msvc@0.162.0':
+    resolution: {integrity: sha512-vSzAKruc1NWf6JFqxGIf41k+qh/0fuuYgCp4ZGMcHnuoJ8XeUqccImhbwcT777I6vZ/6gUzOj0VdmSf0PwclKg==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [win32]
@@ -3076,8 +3076,8 @@ packages:
   '@oxc-project/types@0.158.0':
     resolution: {integrity: sha512-xZ66qA4WmLbTLlxH3mqMd8f9UKbaOzOT0ATwFf4DH/14pMgpUrtqtjyYzOQmgfl2a0iRAAMbQ9G1th/67jRzGw==}
 
-  '@oxc-project/types@0.160.0':
-    resolution: {integrity: sha512-gw4k9syEmnckbOgw2A2FU1TBDdX9hfwV9jEn/uio65pguPzwWiXQS3OIJDMEhv9m06tj9XiEe6RoD0YA+LgreA==}
+  '@oxc-project/types@0.162.0':
+    resolution: {integrity: sha512-SVukuGasuFVkkizEZzNKauDslMfxkN7zxH/62XF81EBwOutSbuiR+ZfhUNB5ub3qPou2Wdr0Pho2Q5fGal2hLQ==}
 
   '@oxfmt/binding-android-arm-eabi@0.35.0':
     resolution: {integrity: sha512-BaRKlM3DyG81y/xWTsE6gZiv89F/3pHe2BqX2H4JbiB8HNVlWWtplzgATAE5IDSdwChdeuWLDTQzJ92Lglw3ZA==}
@@ -4341,11 +4341,17 @@ packages:
   '@vue/compiler-core@3.5.46':
     resolution: {integrity: sha512-yb+N8/mgBcoeqCJPVyJI/D3OphLrSMXnB3ZQUNmRLU/1fsMW4bFfdJWNi9oIj7+EA3ULKKkP7b/VCpcYQYeiuQ==}
 
+  '@vue/compiler-core@3.5.48':
+    resolution: {integrity: sha512-CmXQCSb3UJMwFzkKU1fHj6q/Ab36BsNwfSmeHF1L1DRNVGwkzOhVoIFtNb3oro0E24OoZWKp2mAe/LYi3wPFjg==}
+
   '@vue/compiler-dom@3.4.21':
     resolution: {integrity: sha512-IZC6FKowtT1sl0CR5DpXSiEB5ayw75oT2bma1BEhV7RRR1+cfwLrxc2Z8Zq/RGFzJ8w5r9QtCOvTjQgdn0IKmA==}
 
   '@vue/compiler-dom@3.5.46':
     resolution: {integrity: sha512-Bj3lCSw3DQnDRDxw115XqdLDd0+18Nftlgd8OXSGG+ud74hxJIE17eYrM+VWgQrTMsvJbLh9Hzf2MkwAzru36Q==}
+
+  '@vue/compiler-dom@3.5.48':
+    resolution: {integrity: sha512-KDOIgoJuUh6kyFpNLG7My2dqSZqlPetdjT7sFXa5WjVgWK07DlBDK17gqhb7uct/OEaxDJ9+CbQKVFbmDZiGEQ==}
 
   '@vue/compiler-sfc@3.4.21':
     resolution: {integrity: sha512-me7epoTxYlY+2CUM7hy9PCDdpMPfIwrOvAXud2Upk10g4YLv9UBW7kL798TvMeDhPthkZ0CONNrK2GoeI1ODiQ==}
@@ -4386,6 +4392,9 @@ packages:
   '@vue/shared@3.5.46':
     resolution: {integrity: sha512-P1WePbdzHrcIciWtmY2Im9EFhdakd3rZxYqvalOa3SfoxtF35Q8Uhmj1tKn6bWP4utcOpN8ao6BoJUItq0Uf+g==}
 
+  '@vue/shared@3.5.48':
+    resolution: {integrity: sha512-ikUHOOKXU+tw2kbPWqEh++rIOXac/ruO7RCEn+iQV0QrtwZUTdBrfmx+i54QyNXLMx5FKxtXcX8jJolwA1WVgw==}
+
   '@weapp-core/logger@3.2.7':
     resolution: {integrity: sha512-uGv1JwHBluVS8jsOEUeYriSlOHNF9yZeokAFsgUKV5Y5pf0AdiiYu92oLMCYNwf0NfR8bsXWxFpXSLBlAiDuWw==}
     engines: {node: ^22.23.4 || ^24.22.1 || >=26.12.1}
@@ -4394,14 +4403,14 @@ packages:
     resolution: {integrity: sha512-bNX9v0Hbp0E5s1+a9X7pFWQkJX7UaqQzbkYIivO2B6aXTfn/ZoPjhz2puDYo5MrRKkq7nnre79a75rNxP75ClA==}
     engines: {node: ^22.23.4 || ^24.22.1 || >=26.12.1}
 
-  '@weapp-tailwindcss/css-compat@0.1.5':
-    resolution: {integrity: sha512-sn7pk6SKtZviig5nSITTa+7R087gpAx6+hRIcvxQWDJXvdgJ+MP1Q6fUIj4k9HmsRa4zvaBafGSC3znCqfJfiw==}
+  '@weapp-tailwindcss/css-compat@0.1.6':
+    resolution: {integrity: sha512-U58eNYnbOfFx9UGgKlkD8AkDLOzvaYKvQQpQiupTyJH/Heo6AEClx5J8otY9SM83j3lpsFVmhxtI7o8yGIJ7Nw==}
     engines: {node: ^22.18.0 || >=24.11.0}
     peerDependencies:
       postcss: ^8.5.29
 
-  '@weapp-tailwindcss/engine@0.1.9':
-    resolution: {integrity: sha512-jUYaHFFB5X5MtLofCehiVUSqxhUhFN62TdPe2KqYnaPgYdP/KbyVtwdrHGdot579UCP0CObc3+GEuy1tYmdjPQ==}
+  '@weapp-tailwindcss/engine@0.1.10':
+    resolution: {integrity: sha512-zdpD6TdXax4QNLhUfhImy+h1xfolx5HKGtkIqrswlid3+tZ8nEosfaVoj1e9BcPYGSSqpkXxOI8W9e9T4kANZw==}
     engines: {node: ^22.18.0 || >=24.11.0}
     peerDependencies:
       tailwindcss: ^4.0.0
@@ -4424,66 +4433,66 @@ packages:
     resolution: {integrity: sha512-SHyZk4kFcQrmBvsZk5/5IEqLaYXFuBU2yQi4lRbb/r5rQmLtsAAxNPKpKqE2tFqPcfx69w6MTkEgOdzJVnMgSg==}
     engines: {node: ^20.19.0 || >=22.12.0}
 
-  '@weapp-tailwindcss/native-darwin-arm64@5.8.0':
-    resolution: {integrity: sha512-OpefG8i2kaWOMzyq9lYEV88eq3QcyTTmNN9Iq+50FJdZA48IcnximkAHDl19vVf/dhLUmeA/uejNSIASy5RyQA==}
+  '@weapp-tailwindcss/native-darwin-arm64@5.8.2':
+    resolution: {integrity: sha512-kc9MvcT+i39zf3rjk3xOlPx33+Cjm2TDjKgYiWE774uiBxUYB+j6lawqqCR3cDqe5ykpObUyvaJ+1Yzy8ZpElQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [darwin]
 
-  '@weapp-tailwindcss/native-darwin-x64@5.8.0':
-    resolution: {integrity: sha512-bBmGU1ir7E1errRDBM1OHs/7SejwZp8OrH2Ixx3sDh5p0z5DeKWIegt//cKCi8XBs/nNTtNEuDewgHmxXbBYLA==}
+  '@weapp-tailwindcss/native-darwin-x64@5.8.2':
+    resolution: {integrity: sha512-srmPgi2J7Iisq6aNTkZmm3FzWoykWvrdrHL9rJi5F0tFnTyz9tysWl6+qPGiHStYJZORHasXu56TKarrYJdfXA==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [darwin]
 
-  '@weapp-tailwindcss/native-linux-arm64-gnu@5.8.0':
-    resolution: {integrity: sha512-s3ycG5QnqknUnoZF77N+I3g8OofSzPwTThGay1bSiqLN4bYjs5rFu4fpPycQ+yi9VQQ5ZaORoG28hMLNgtASUw==}
+  '@weapp-tailwindcss/native-linux-arm64-gnu@5.8.2':
+    resolution: {integrity: sha512-wxml4aiERLS1i32LhEmx/u4SY2SIkXhgTSmzWnQ6pV87MB5ZRXo4Y+1TeS7Vcxkhy29qCSvrxo7Z8Eb2UJ3yOA==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@weapp-tailwindcss/native-linux-arm64-musl@5.8.0':
-    resolution: {integrity: sha512-nBCqR1rXmLYQyJ4gykQKRfu56et0QP3fIEQstKeH4Cpgeq8TND5axc70chiX+a1ZP37DGqBsXnlAvOtpYMotLg==}
+  '@weapp-tailwindcss/native-linux-arm64-musl@5.8.2':
+    resolution: {integrity: sha512-GUXG00t1IZhFON/jm5sw8oZsZGIAJxwWebfxzQifLfk8s0QxK87bI2JHPFrSZ+Ty/m+wjgbrXFf0ZMfMTN4J7Q==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@weapp-tailwindcss/native-linux-x64-gnu@5.8.0':
-    resolution: {integrity: sha512-h8lWObPRcybcHhOVtLsHSBvqVtocm47gUzy0S/uavgUYtXy9FDJTJS/SnVzH3AHbOoD3MhUt801C0uO+lC2idg==}
+  '@weapp-tailwindcss/native-linux-x64-gnu@5.8.2':
+    resolution: {integrity: sha512-8xGJGb7LnfxROqrrmvnsnnQbQcixkeyT7K+ZSdCUwdjlOuzAP9AqAhbyeKyO0pYzIhzUjJwk1hBR3W96+XlaFw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@weapp-tailwindcss/native-linux-x64-musl@5.8.0':
-    resolution: {integrity: sha512-Ou+jqWbsb2uSe6ngsqGwvV1sPfVo/Y6HzgyqPYNB5Itl93Gf2nuCHhgCw+XSRjMLpgTKIlY8G4fA6Oq2OFEHKQ==}
+  '@weapp-tailwindcss/native-linux-x64-musl@5.8.2':
+    resolution: {integrity: sha512-KMHQ6g9JPho36JGqsvMVaX7mSShQp3jkXVnp0NFGSJ5lrWRxPWgchRg+ykMiOeA9+76hOlToXCxUINoUu5/Arg==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@weapp-tailwindcss/native-win32-arm64-msvc@5.8.0':
-    resolution: {integrity: sha512-QwwWZB5UKmcyO6RaMUqL+yvk8f0Lovan2QmushazcBGWw72m9VCpzUkyaleX82n1choqDhKintKjWG0VuL/CuA==}
+  '@weapp-tailwindcss/native-win32-arm64-msvc@5.8.2':
+    resolution: {integrity: sha512-F9r3oS3eb6HQKm4TsGdsKX6737JaOujoADd8Tdp8Z3d7eyY1jLymB2AFup8lvbD+yQMZpyyrol+doR8O7ywhAg==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [win32]
 
-  '@weapp-tailwindcss/native-win32-x64-msvc@5.8.0':
-    resolution: {integrity: sha512-tPU1WiEL7zt4VduBLLrfEpdw13a63jdMfKO86oXnKRutunMP4BG2psUrKDALJt3+dwChCH7wFC5naZ0hVbPCFw==}
+  '@weapp-tailwindcss/native-win32-x64-msvc@5.8.2':
+    resolution: {integrity: sha512-ZfD56jtspkmekAze2xvVS/EKwBv8ecCaEqJr36abGsdTFu1tn8cDN9xMdH1XF6VvSeFKazvb6JnlIpnqcjuH9w==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [win32]
 
-  '@weapp-tailwindcss/postcss-calc@1.0.16':
-    resolution: {integrity: sha512-vIxGj/RqWLb19l8Tq38bhMaKzCXzbSjDtGn/5l6fniDytO3JSB41H1CW83SN+anBNVVMmmX36T/Q7hSN3TY6cA==}
+  '@weapp-tailwindcss/postcss-calc@1.0.17':
+    resolution: {integrity: sha512-mRwJticXP71fgrTfHksikPiEetMqe9LSTAbjdIYEC0XivOzSShD+QclNdBTi8CLXlD2PPXdiHAUayxA5oK/j0Q==}
     engines: {node: ^20.19.0 || >=22.12.0}
     peerDependencies:
       postcss: ^8.4.38
 
-  '@weapp-tailwindcss/postcss@4.1.0':
-    resolution: {integrity: sha512-qoStWD9lOX4+ArAw/KaOuMhSCt+u06lF3IdaXWtjWZnJbmhQwoMpvNrqFdaETYfn5zLke9nUAwC/BtJ1CgpUyg==}
+  '@weapp-tailwindcss/postcss@4.1.2':
+    resolution: {integrity: sha512-3pzADCjH/nV8qbAymPSqmVf+jXvV0mR1XwfL0GycYCQhhu6fuLWmqXJpaPBfNS+KwFSmoL1HyDJe7YHxW8CH0Q==}
     engines: {node: ^20.19.0 || >=22.12.0}
     peerDependencies:
       lightningcss: ^1.33.0
@@ -6268,12 +6277,12 @@ packages:
   longest-streak@3.1.0:
     resolution: {integrity: sha512-9Ri+o0JYgehTaVBBDoMqIl8GXtbWg711O3srftcHhZ0dqnETqLaoIK0x17fUw9rFSlK/0NlsKe0Ahhyl5pXE2g==}
 
-  lru-cache@11.5.3:
-    resolution: {integrity: sha512-U4N8FgzmWxc8k1VH8Kr6lQg18U7Fjvby6wXHVRX/ZZ7IwWbRMgrRbP0Wrb5q5NVinryp4SQampHKdvtecItxUg==}
-    engines: {node: 20 || >=22}
-
   lru-cache@11.5.4:
     resolution: {integrity: sha512-B8nJCTi8JuSaDBg0tBdnImV6j5O2CXaqKfdj24ZTCFbyivN8KZ2Z+RL3aHjwJAfLutD9cNnObG4SIgW4gMufiw==}
+    engines: {node: 20 || >=22}
+
+  lru-cache@11.6.0:
+    resolution: {integrity: sha512-YkzBl7mf6lJnQyG73hQg/cP4ScPVne3glI5MWlBRdHawpugolNHSQE6hQQ98JhSLldiMpC0JC38DUgZsKqXrDQ==}
     engines: {node: 20 || >=22}
 
   lru-cache@5.1.1:
@@ -6287,6 +6296,9 @@ packages:
 
   magic-string@1.4.5:
     resolution: {integrity: sha512-oLLC2+YvQUfAa+vxoufE/yc1icb87M9iXIRqAoR/2EhE/8cb3SF/+Gi0c2By1B+5Vz2e2vQtUvHiu1+63Znh+w==}
+
+  magic-string@1.5.2:
+    resolution: {integrity: sha512-2qRBu+k3e4ZLm5+37y3SCuyZTKnb0wu+yl31AHzCOS18Ys4KU4KRhcVb07LEGwiU7biGuHR1Bc6bWlovOUByaA==}
 
   make-fetch-happen@16.0.2:
     resolution: {integrity: sha512-IUlTXyoHTIWxcy4ZoQEyWzPwyE5GX9At5NcJTWzlW+5JXhvWDjDOj0F0qYIgoREKRR8csah8wNpxRuDeiGlEGQ==}
@@ -6701,8 +6713,8 @@ packages:
     resolution: {integrity: sha512-Sv0OvhPiMutICiwORAUefv02DCPb62IelBmo8ZsSrRHyI3FStqIWZvjqDkvtjU+lcujo7UNir+dCwKSqlEQ/5w==}
     engines: {node: '>=10', yarn: ^1.22.4}
 
-  oxc-parser@0.160.0:
-    resolution: {integrity: sha512-IIc9PydmdnTcH1hucWCHfTUbAuHWPDEs8+WlmW7td3jJnaYrbzvPQgcc99FEJc0gURrVU8EskpAr2VMyJ8VbzA==}
+  oxc-parser@0.162.0:
+    resolution: {integrity: sha512-XPZLahJqf6Jx/smzvY9OWJE8V2ITTmFMhDfE9KGCkl+k5fbZ3Yu9KXxTaxKBGYYc7Qs+LgQPL22rcw9SwI3Drg==}
     engines: {node: ^20.19.0 || >=22.12.0}
 
   oxc-walker@1.1.1:
@@ -7186,10 +7198,6 @@ packages:
     resolution: {integrity: sha512-Q8qQfPiZ+THO/3ZrOrO0cJJKfpYCagtMUkXbnEfmgUjwXg6z/WBeOyS9APBBPCTSiDV+s4SwQGu8yFsiMRIudg==}
     engines: {node: '>=4'}
 
-  postcss-selector-parser@7.1.7:
-    resolution: {integrity: sha512-wWBro/7hJ40ye6TPiXkUQoXKCw23xSsjriUvqd7Uls9Sso3oLiON1flc18cCdnjgCRXw4fBVqUJJeOdDTh3P3g==}
-    engines: {node: '>=4'}
-
   postcss-selector-parser@7.2.1:
     resolution: {integrity: sha512-GwxlMgTTXwIom+ebC7an3k6RaJDwklRQQnfiXsLPGicu8FYV/k/+1/9YY2OU2+r938H2t4X0TDxoif+HP2rjzQ==}
     engines: {node: '>=4'}
@@ -7208,6 +7216,10 @@ packages:
 
   postcss@8.5.34:
     resolution: {integrity: sha512-P1Qzj0XXZjMda74C7qiVnBG90UKNbyNUAOeQRBW8X63RsIMV57gevRqjnkELdwtZ/S2/uQFksJhmwuN8xShLPw==}
+    engines: {node: ^10 || ^12 || >=14}
+
+  postcss@8.5.35:
+    resolution: {integrity: sha512-BcO2AITrmcLMT9E6ePMePF2b8zIO3bDQrwcojnCZFncJ0V5cdITS09TOST7mj1wm/lCCMPmwkYUX3kY5zdLifA==}
     engines: {node: ^10 || ^12 || >=14}
 
   postcss@8.5.6:
@@ -8263,11 +8275,11 @@ packages:
     engines: {node: ^22.23.4 || ^24.22.1 || >=26.12.1}
     hasBin: true
 
-  weapp-style-injector@1.0.10:
-    resolution: {integrity: sha512-tyMCTGzxFvQHnoC8c3cRVReVspIENQwJAynHujHi14bznZeAv8TUi/G+uuKDHIVefnS1uYgpIlsD8FtLKd4kjA==}
+  weapp-style-injector@1.0.11:
+    resolution: {integrity: sha512-W56HlVsCfmaULPBnm98S4NLEjtbdVgIYGGVut3FbXrWiNUKL++oTMkxVyeP2p84+/aJk585a7n6WJsILBvwIIA==}
     engines: {node: ^20.19.0 || >=22.12.0}
     peerDependencies:
-      vite: ^5.2.0 || ^6.0.0 || ^7.0.0 || ^8.0.0
+      vite: ^4.5.0 || ^5.2.0 || ^6.0.0 || ^7.0.0 || ^8.0.0
       webpack: ^5.0.0
     peerDependenciesMeta:
       vite:
@@ -8275,13 +8287,13 @@ packages:
       webpack:
         optional: true
 
-  weapp-tailwindcss@5.8.0:
-    resolution: {integrity: sha512-LHZsNuxC9rKe2hW6hJYdlb9xuZz7ueoIapnExbpUxcEiDI8ES4AZJWOc93iT1FOGnYMAT6S1YmlvL7Cd+xEy0A==}
+  weapp-tailwindcss@5.8.2:
+    resolution: {integrity: sha512-CsuU0TaCqdt0qrdiHXktqwDGyriMExk9NYxBqqg1VyQTECXyUmXpapiLCFe/dvT/nOUTy5bQKokVL3WCRORnJQ==}
     engines: {node: ^22.18.0 || >=24.11.0}
     peerDependencies:
       '@mpxjs/webpack-plugin': '>=2.0.0 <3.0.0'
       tailwindcss: ^4.0.0
-      vite: ^5.2.0 || ^6.0.0 || ^7.0.0 || ^8.0.0
+      vite: ^4.5.0 || ^5.2.0 || ^6.0.0 || ^7.0.0 || ^8.0.0
     peerDependenciesMeta:
       '@mpxjs/webpack-plugin':
         optional: true
@@ -9490,353 +9502,345 @@ snapshots:
       '@csstools/css-parser-algorithms': 4.0.3(@csstools/css-tokenizer@4.0.3)
       '@csstools/css-tokenizer': 4.0.3
 
-  '@csstools/postcss-alpha-function@2.0.17(postcss@8.5.34)':
+  '@csstools/postcss-alpha-function@2.0.17(postcss@8.5.35)':
     dependencies:
       '@csstools/css-color-parser': 4.2.8(@csstools/css-parser-algorithms@4.0.3(@csstools/css-tokenizer@4.0.3))(@csstools/css-tokenizer@4.0.3)
       '@csstools/css-parser-algorithms': 4.0.3(@csstools/css-tokenizer@4.0.3)
       '@csstools/css-tokenizer': 4.0.3
-      '@csstools/postcss-progressive-custom-properties': 5.1.5(postcss@8.5.34)
-      '@csstools/utilities': 3.0.0(postcss@8.5.34)
-      postcss: 8.5.34
+      '@csstools/postcss-progressive-custom-properties': 5.1.5(postcss@8.5.35)
+      '@csstools/utilities': 3.0.0(postcss@8.5.35)
+      postcss: 8.5.35
 
-  '@csstools/postcss-cascade-layers@6.0.2(postcss@8.5.34)':
+  '@csstools/postcss-cascade-layers@6.0.2(postcss@8.5.35)':
     dependencies:
-      '@csstools/selector-specificity': 6.0.1(postcss-selector-parser@7.1.7)
-      postcss: 8.5.34
-      postcss-selector-parser: 7.1.7
+      '@csstools/selector-specificity': 6.0.1(postcss-selector-parser@7.2.1)
+      postcss: 8.5.35
+      postcss-selector-parser: 7.2.1
 
-  '@csstools/postcss-color-function-display-p3-linear@2.0.17(postcss@8.5.34)':
-    dependencies:
-      '@csstools/css-color-parser': 4.2.8(@csstools/css-parser-algorithms@4.0.3(@csstools/css-tokenizer@4.0.3))(@csstools/css-tokenizer@4.0.3)
-      '@csstools/css-parser-algorithms': 4.0.3(@csstools/css-tokenizer@4.0.3)
-      '@csstools/css-tokenizer': 4.0.3
-      '@csstools/postcss-progressive-custom-properties': 5.1.5(postcss@8.5.34)
-      '@csstools/utilities': 3.0.0(postcss@8.5.34)
-      postcss: 8.5.34
-
-  '@csstools/postcss-color-function@5.0.16(postcss@8.5.34)':
+  '@csstools/postcss-color-function-display-p3-linear@2.0.17(postcss@8.5.35)':
     dependencies:
       '@csstools/css-color-parser': 4.2.8(@csstools/css-parser-algorithms@4.0.3(@csstools/css-tokenizer@4.0.3))(@csstools/css-tokenizer@4.0.3)
       '@csstools/css-parser-algorithms': 4.0.3(@csstools/css-tokenizer@4.0.3)
       '@csstools/css-tokenizer': 4.0.3
-      '@csstools/postcss-progressive-custom-properties': 5.1.5(postcss@8.5.34)
-      '@csstools/utilities': 3.0.0(postcss@8.5.34)
-      postcss: 8.5.34
+      '@csstools/postcss-progressive-custom-properties': 5.1.5(postcss@8.5.35)
+      '@csstools/utilities': 3.0.0(postcss@8.5.35)
+      postcss: 8.5.35
 
-  '@csstools/postcss-color-mix-function@4.0.17(postcss@8.5.34)':
+  '@csstools/postcss-color-function@5.0.16(postcss@8.5.35)':
     dependencies:
       '@csstools/css-color-parser': 4.2.8(@csstools/css-parser-algorithms@4.0.3(@csstools/css-tokenizer@4.0.3))(@csstools/css-tokenizer@4.0.3)
       '@csstools/css-parser-algorithms': 4.0.3(@csstools/css-tokenizer@4.0.3)
       '@csstools/css-tokenizer': 4.0.3
-      '@csstools/postcss-progressive-custom-properties': 5.1.5(postcss@8.5.34)
-      '@csstools/utilities': 3.0.0(postcss@8.5.34)
-      postcss: 8.5.34
+      '@csstools/postcss-progressive-custom-properties': 5.1.5(postcss@8.5.35)
+      '@csstools/utilities': 3.0.0(postcss@8.5.35)
+      postcss: 8.5.35
 
-  '@csstools/postcss-color-mix-variadic-function-arguments@2.0.17(postcss@8.5.34)':
+  '@csstools/postcss-color-mix-function@4.0.17(postcss@8.5.35)':
     dependencies:
       '@csstools/css-color-parser': 4.2.8(@csstools/css-parser-algorithms@4.0.3(@csstools/css-tokenizer@4.0.3))(@csstools/css-tokenizer@4.0.3)
       '@csstools/css-parser-algorithms': 4.0.3(@csstools/css-tokenizer@4.0.3)
       '@csstools/css-tokenizer': 4.0.3
-      '@csstools/postcss-progressive-custom-properties': 5.1.5(postcss@8.5.34)
-      '@csstools/utilities': 3.0.0(postcss@8.5.34)
-      postcss: 8.5.34
+      '@csstools/postcss-progressive-custom-properties': 5.1.5(postcss@8.5.35)
+      '@csstools/utilities': 3.0.0(postcss@8.5.35)
+      postcss: 8.5.35
 
-  '@csstools/postcss-container-rule-prelude-list@1.0.5(postcss@8.5.34)':
-    dependencies:
-      '@csstools/css-parser-algorithms': 4.0.3(@csstools/css-tokenizer@4.0.3)
-      '@csstools/css-tokenizer': 4.0.3
-      postcss: 8.5.34
-
-  '@csstools/postcss-content-alt-text@3.0.9(postcss@8.5.34)':
-    dependencies:
-      '@csstools/css-parser-algorithms': 4.0.3(@csstools/css-tokenizer@4.0.3)
-      '@csstools/css-tokenizer': 4.0.3
-      '@csstools/postcss-progressive-custom-properties': 5.1.5(postcss@8.5.34)
-      '@csstools/utilities': 3.0.0(postcss@8.5.34)
-      postcss: 8.5.34
-
-  '@csstools/postcss-contrast-color-function@3.0.17(postcss@8.5.34)':
+  '@csstools/postcss-color-mix-variadic-function-arguments@2.0.17(postcss@8.5.35)':
     dependencies:
       '@csstools/css-color-parser': 4.2.8(@csstools/css-parser-algorithms@4.0.3(@csstools/css-tokenizer@4.0.3))(@csstools/css-tokenizer@4.0.3)
       '@csstools/css-parser-algorithms': 4.0.3(@csstools/css-tokenizer@4.0.3)
       '@csstools/css-tokenizer': 4.0.3
-      '@csstools/postcss-progressive-custom-properties': 5.1.5(postcss@8.5.34)
-      '@csstools/utilities': 3.0.0(postcss@8.5.34)
-      postcss: 8.5.34
+      '@csstools/postcss-progressive-custom-properties': 5.1.5(postcss@8.5.35)
+      '@csstools/utilities': 3.0.0(postcss@8.5.35)
+      postcss: 8.5.35
 
-  '@csstools/postcss-custom-functions@1.1.0(postcss@8.5.34)':
+  '@csstools/postcss-container-rule-prelude-list@1.0.5(postcss@8.5.35)':
+    dependencies:
+      '@csstools/css-parser-algorithms': 4.0.3(@csstools/css-tokenizer@4.0.3)
+      '@csstools/css-tokenizer': 4.0.3
+      postcss: 8.5.35
+
+  '@csstools/postcss-content-alt-text@3.0.9(postcss@8.5.35)':
+    dependencies:
+      '@csstools/css-parser-algorithms': 4.0.3(@csstools/css-tokenizer@4.0.3)
+      '@csstools/css-tokenizer': 4.0.3
+      '@csstools/postcss-progressive-custom-properties': 5.1.5(postcss@8.5.35)
+      '@csstools/utilities': 3.0.0(postcss@8.5.35)
+      postcss: 8.5.35
+
+  '@csstools/postcss-contrast-color-function@3.0.17(postcss@8.5.35)':
+    dependencies:
+      '@csstools/css-color-parser': 4.2.8(@csstools/css-parser-algorithms@4.0.3(@csstools/css-tokenizer@4.0.3))(@csstools/css-tokenizer@4.0.3)
+      '@csstools/css-parser-algorithms': 4.0.3(@csstools/css-tokenizer@4.0.3)
+      '@csstools/css-tokenizer': 4.0.3
+      '@csstools/postcss-progressive-custom-properties': 5.1.5(postcss@8.5.35)
+      '@csstools/utilities': 3.0.0(postcss@8.5.35)
+      postcss: 8.5.35
+
+  '@csstools/postcss-custom-functions@1.1.0(postcss@8.5.35)':
     dependencies:
       '@csstools/cascade-layer-name-parser': 3.0.3(@csstools/css-parser-algorithms@4.0.3(@csstools/css-tokenizer@4.0.3))(@csstools/css-tokenizer@4.0.3)
       '@csstools/css-parser-algorithms': 4.0.3(@csstools/css-tokenizer@4.0.3)
       '@csstools/css-tokenizer': 4.0.3
       '@csstools/custom-function-parser': 2.0.0(@csstools/css-parser-algorithms@4.0.3(@csstools/css-tokenizer@4.0.3))(@csstools/css-tokenizer@4.0.3)
       '@csstools/generate-idents': 1.0.0
-      '@csstools/utilities-for-property-registrations': 1.0.0(@csstools/css-parser-algorithms@4.0.3(@csstools/css-tokenizer@4.0.3))(@csstools/css-tokenizer@4.0.3)(postcss@8.5.34)
-      postcss: 8.5.34
+      '@csstools/utilities-for-property-registrations': 1.0.0(@csstools/css-parser-algorithms@4.0.3(@csstools/css-tokenizer@4.0.3))(@csstools/css-tokenizer@4.0.3)(postcss@8.5.35)
+      postcss: 8.5.35
 
-  '@csstools/postcss-exponential-functions@3.0.10(postcss@8.5.34)':
+  '@csstools/postcss-exponential-functions@3.0.10(postcss@8.5.35)':
     dependencies:
       '@csstools/css-calc': 3.4.4(@csstools/css-parser-algorithms@4.0.3(@csstools/css-tokenizer@4.0.3))(@csstools/css-tokenizer@4.0.3)
       '@csstools/css-parser-algorithms': 4.0.3(@csstools/css-tokenizer@4.0.3)
       '@csstools/css-tokenizer': 4.0.3
-      postcss: 8.5.34
+      postcss: 8.5.35
 
-  '@csstools/postcss-fit-tolerance-property@1.0.1(postcss@8.5.34)':
+  '@csstools/postcss-fit-tolerance-property@1.0.1(postcss@8.5.35)':
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
 
-  '@csstools/postcss-font-format-keywords@5.0.0(postcss@8.5.34)':
+  '@csstools/postcss-font-format-keywords@5.0.0(postcss@8.5.35)':
     dependencies:
-      '@csstools/utilities': 3.0.0(postcss@8.5.34)
-      postcss: 8.5.34
+      '@csstools/utilities': 3.0.0(postcss@8.5.35)
+      postcss: 8.5.35
       postcss-value-parser: 4.2.0
 
-  '@csstools/postcss-font-width-property@1.0.0(postcss@8.5.34)':
+  '@csstools/postcss-font-width-property@1.0.0(postcss@8.5.35)':
     dependencies:
-      '@csstools/utilities': 3.0.0(postcss@8.5.34)
-      postcss: 8.5.34
+      '@csstools/utilities': 3.0.0(postcss@8.5.35)
+      postcss: 8.5.35
 
-  '@csstools/postcss-gamut-mapping@3.0.17(postcss@8.5.34)':
+  '@csstools/postcss-gamut-mapping@3.0.17(postcss@8.5.35)':
     dependencies:
       '@csstools/css-color-parser': 4.2.8(@csstools/css-parser-algorithms@4.0.3(@csstools/css-tokenizer@4.0.3))(@csstools/css-tokenizer@4.0.3)
       '@csstools/css-parser-algorithms': 4.0.3(@csstools/css-tokenizer@4.0.3)
       '@csstools/css-tokenizer': 4.0.3
-      postcss: 8.5.34
+      postcss: 8.5.35
 
-  '@csstools/postcss-gradients-interpolation-method@6.0.17(postcss@8.5.34)':
+  '@csstools/postcss-gradients-interpolation-method@6.0.17(postcss@8.5.35)':
     dependencies:
       '@csstools/css-color-parser': 4.2.8(@csstools/css-parser-algorithms@4.0.3(@csstools/css-tokenizer@4.0.3))(@csstools/css-tokenizer@4.0.3)
       '@csstools/css-parser-algorithms': 4.0.3(@csstools/css-tokenizer@4.0.3)
       '@csstools/css-tokenizer': 4.0.3
-      '@csstools/postcss-progressive-custom-properties': 5.1.5(postcss@8.5.34)
-      '@csstools/utilities': 3.0.0(postcss@8.5.34)
-      postcss: 8.5.34
+      '@csstools/postcss-progressive-custom-properties': 5.1.5(postcss@8.5.35)
+      '@csstools/utilities': 3.0.0(postcss@8.5.35)
+      postcss: 8.5.35
 
-  '@csstools/postcss-hwb-function@5.0.17(postcss@8.5.34)':
+  '@csstools/postcss-hwb-function@5.0.17(postcss@8.5.35)':
     dependencies:
       '@csstools/css-color-parser': 4.2.8(@csstools/css-parser-algorithms@4.0.3(@csstools/css-tokenizer@4.0.3))(@csstools/css-tokenizer@4.0.3)
       '@csstools/css-parser-algorithms': 4.0.3(@csstools/css-tokenizer@4.0.3)
       '@csstools/css-tokenizer': 4.0.3
-      '@csstools/postcss-progressive-custom-properties': 5.1.5(postcss@8.5.34)
-      '@csstools/utilities': 3.0.0(postcss@8.5.34)
-      postcss: 8.5.34
+      '@csstools/postcss-progressive-custom-properties': 5.1.5(postcss@8.5.35)
+      '@csstools/utilities': 3.0.0(postcss@8.5.35)
+      postcss: 8.5.35
 
-  '@csstools/postcss-ic-unit@5.0.6(postcss@8.5.34)':
+  '@csstools/postcss-ic-unit@5.0.6(postcss@8.5.35)':
     dependencies:
-      '@csstools/postcss-progressive-custom-properties': 5.1.5(postcss@8.5.34)
-      '@csstools/utilities': 3.0.0(postcss@8.5.34)
-      postcss: 8.5.34
+      '@csstools/postcss-progressive-custom-properties': 5.1.5(postcss@8.5.35)
+      '@csstools/utilities': 3.0.0(postcss@8.5.35)
+      postcss: 8.5.35
       postcss-value-parser: 4.2.0
 
-  '@csstools/postcss-image-function@1.0.8(postcss@8.5.34)':
+  '@csstools/postcss-image-function@1.0.8(postcss@8.5.35)':
     dependencies:
       '@csstools/css-parser-algorithms': 4.0.3(@csstools/css-tokenizer@4.0.3)
       '@csstools/css-tokenizer': 4.0.3
-      '@csstools/postcss-progressive-custom-properties': 5.1.5(postcss@8.5.34)
-      '@csstools/utilities': 3.0.0(postcss@8.5.34)
-      postcss: 8.5.34
+      '@csstools/postcss-progressive-custom-properties': 5.1.5(postcss@8.5.35)
+      '@csstools/utilities': 3.0.0(postcss@8.5.35)
+      postcss: 8.5.35
 
-  '@csstools/postcss-initial@3.0.0(postcss@8.5.34)':
+  '@csstools/postcss-initial@3.0.0(postcss@8.5.35)':
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
 
-  '@csstools/postcss-is-pseudo-class@6.0.3(postcss@8.5.34)':
+  '@csstools/postcss-is-pseudo-class@6.0.3(postcss@8.5.35)':
     dependencies:
-      '@csstools/selector-specificity': 6.0.1(postcss-selector-parser@7.1.7)
-      postcss: 8.5.34
-      postcss-selector-parser: 7.1.7
+      '@csstools/selector-specificity': 6.0.1(postcss-selector-parser@7.2.1)
+      postcss: 8.5.35
+      postcss-selector-parser: 7.2.1
 
-  '@csstools/postcss-light-dark-function@3.0.9(postcss@8.5.34)':
+  '@csstools/postcss-light-dark-function@3.0.9(postcss@8.5.35)':
     dependencies:
       '@csstools/css-parser-algorithms': 4.0.3(@csstools/css-tokenizer@4.0.3)
       '@csstools/css-tokenizer': 4.0.3
-      '@csstools/postcss-progressive-custom-properties': 5.1.5(postcss@8.5.34)
-      '@csstools/utilities': 3.0.0(postcss@8.5.34)
-      postcss: 8.5.34
+      '@csstools/postcss-progressive-custom-properties': 5.1.5(postcss@8.5.35)
+      '@csstools/utilities': 3.0.0(postcss@8.5.35)
+      postcss: 8.5.35
 
-  '@csstools/postcss-logical-float-and-clear@4.0.0(postcss@8.5.34)':
+  '@csstools/postcss-logical-float-and-clear@4.0.0(postcss@8.5.35)':
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
 
-  '@csstools/postcss-logical-overflow@3.0.0(postcss@8.5.34)':
+  '@csstools/postcss-logical-overflow@3.0.0(postcss@8.5.35)':
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
 
-  '@csstools/postcss-logical-overscroll-behavior@3.0.0(postcss@8.5.34)':
+  '@csstools/postcss-logical-overscroll-behavior@3.0.0(postcss@8.5.35)':
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
 
-  '@csstools/postcss-logical-resize@4.0.0(postcss@8.5.34)':
+  '@csstools/postcss-logical-resize@4.0.0(postcss@8.5.35)':
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-value-parser: 4.2.0
 
-  '@csstools/postcss-logical-viewport-units@4.0.5(postcss@8.5.34)':
+  '@csstools/postcss-logical-viewport-units@4.0.5(postcss@8.5.35)':
     dependencies:
       '@csstools/css-tokenizer': 4.0.3
-      '@csstools/postcss-progressive-custom-properties': 5.1.5(postcss@8.5.34)
-      '@csstools/utilities': 3.0.0(postcss@8.5.34)
-      postcss: 8.5.34
+      '@csstools/postcss-progressive-custom-properties': 5.1.5(postcss@8.5.35)
+      '@csstools/utilities': 3.0.0(postcss@8.5.35)
+      postcss: 8.5.35
 
-  '@csstools/postcss-media-minmax@3.0.9(postcss@8.5.34)':
+  '@csstools/postcss-media-minmax@3.0.9(postcss@8.5.35)':
     dependencies:
       '@csstools/css-calc': 3.4.4(@csstools/css-parser-algorithms@4.0.3(@csstools/css-tokenizer@4.0.3))(@csstools/css-tokenizer@4.0.3)
       '@csstools/css-parser-algorithms': 4.0.3(@csstools/css-tokenizer@4.0.3)
       '@csstools/css-tokenizer': 4.0.3
       '@csstools/media-query-list-parser': 5.0.3(@csstools/css-parser-algorithms@4.0.3(@csstools/css-tokenizer@4.0.3))(@csstools/css-tokenizer@4.0.3)
-      postcss: 8.5.34
+      postcss: 8.5.35
 
-  '@csstools/postcss-media-queries-aspect-ratio-number-values@4.0.3(postcss@8.5.34)':
+  '@csstools/postcss-media-queries-aspect-ratio-number-values@4.0.3(postcss@8.5.35)':
     dependencies:
       '@csstools/css-parser-algorithms': 4.0.3(@csstools/css-tokenizer@4.0.3)
       '@csstools/css-tokenizer': 4.0.3
       '@csstools/media-query-list-parser': 5.0.3(@csstools/css-parser-algorithms@4.0.3(@csstools/css-tokenizer@4.0.3))(@csstools/css-tokenizer@4.0.3)
-      postcss: 8.5.34
+      postcss: 8.5.35
 
-  '@csstools/postcss-mixins@1.2.0(postcss@8.5.34)':
+  '@csstools/postcss-mixins@1.2.0(postcss@8.5.35)':
     dependencies:
       '@csstools/css-parser-algorithms': 4.0.3(@csstools/css-tokenizer@4.0.3)
       '@csstools/css-tokenizer': 4.0.3
       '@csstools/custom-function-parser': 2.0.0(@csstools/css-parser-algorithms@4.0.3(@csstools/css-tokenizer@4.0.3))(@csstools/css-tokenizer@4.0.3)
       '@csstools/generate-idents': 1.0.0
-      '@csstools/utilities-for-private-properties': 1.0.1(@csstools/css-parser-algorithms@4.0.3(@csstools/css-tokenizer@4.0.3))(@csstools/css-tokenizer@4.0.3)(postcss@8.5.34)
-      postcss: 8.5.34
+      '@csstools/utilities-for-private-properties': 1.0.1(@csstools/css-parser-algorithms@4.0.3(@csstools/css-tokenizer@4.0.3))(@csstools/css-tokenizer@4.0.3)(postcss@8.5.35)
+      postcss: 8.5.35
 
-  '@csstools/postcss-nested-calc@5.0.2(postcss@8.5.34)':
+  '@csstools/postcss-nested-calc@5.0.2(postcss@8.5.35)':
     dependencies:
-      '@csstools/utilities': 3.0.0(postcss@8.5.34)
-      postcss: 8.5.34
+      '@csstools/utilities': 3.0.0(postcss@8.5.35)
+      postcss: 8.5.35
       postcss-value-parser: 4.2.0
 
-  '@csstools/postcss-normalize-display-values@5.0.1(postcss@8.5.34)':
+  '@csstools/postcss-normalize-display-values@5.0.1(postcss@8.5.35)':
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-value-parser: 4.2.0
 
-  '@csstools/postcss-oklab-function@5.0.17(postcss@8.5.34)':
+  '@csstools/postcss-oklab-function@5.0.17(postcss@8.5.35)':
     dependencies:
       '@csstools/css-color-parser': 4.2.8(@csstools/css-parser-algorithms@4.0.3(@csstools/css-tokenizer@4.0.3))(@csstools/css-tokenizer@4.0.3)
       '@csstools/css-parser-algorithms': 4.0.3(@csstools/css-tokenizer@4.0.3)
       '@csstools/css-tokenizer': 4.0.3
-      '@csstools/postcss-progressive-custom-properties': 5.1.5(postcss@8.5.34)
-      '@csstools/utilities': 3.0.0(postcss@8.5.34)
-      postcss: 8.5.34
+      '@csstools/postcss-progressive-custom-properties': 5.1.5(postcss@8.5.35)
+      '@csstools/utilities': 3.0.0(postcss@8.5.35)
+      postcss: 8.5.35
 
-  '@csstools/postcss-position-area-property@2.0.0(postcss@8.5.34)':
+  '@csstools/postcss-position-area-property@2.0.0(postcss@8.5.35)':
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
 
-  '@csstools/postcss-progressive-custom-properties@5.1.5(postcss@8.5.34)':
+  '@csstools/postcss-progressive-custom-properties@5.1.5(postcss@8.5.35)':
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-value-parser: 4.2.0
 
-  '@csstools/postcss-property-rule-optional-descriptors@1.0.0(postcss@8.5.34)':
+  '@csstools/postcss-property-rule-optional-descriptors@1.0.0(postcss@8.5.35)':
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
 
-  '@csstools/postcss-property-rule-prelude-list@2.0.4(postcss@8.5.34)':
+  '@csstools/postcss-property-rule-prelude-list@2.0.4(postcss@8.5.35)':
     dependencies:
       '@csstools/css-parser-algorithms': 4.0.3(@csstools/css-tokenizer@4.0.3)
       '@csstools/css-tokenizer': 4.0.3
-      postcss: 8.5.34
+      postcss: 8.5.35
 
-  '@csstools/postcss-random-function@4.0.6(postcss@8.5.34)':
+  '@csstools/postcss-random-function@4.0.6(postcss@8.5.35)':
     dependencies:
       '@csstools/css-calc': 3.4.4(@csstools/css-parser-algorithms@4.0.3(@csstools/css-tokenizer@4.0.3))(@csstools/css-tokenizer@4.0.3)
       '@csstools/css-parser-algorithms': 4.0.3(@csstools/css-tokenizer@4.0.3)
       '@csstools/css-tokenizer': 4.0.3
-      postcss: 8.5.34
+      postcss: 8.5.35
 
-  '@csstools/postcss-relative-color-syntax@4.0.17(postcss@8.5.34)':
+  '@csstools/postcss-relative-color-syntax@4.0.17(postcss@8.5.35)':
     dependencies:
       '@csstools/css-color-parser': 4.2.8(@csstools/css-parser-algorithms@4.0.3(@csstools/css-tokenizer@4.0.3))(@csstools/css-tokenizer@4.0.3)
       '@csstools/css-parser-algorithms': 4.0.3(@csstools/css-tokenizer@4.0.3)
       '@csstools/css-tokenizer': 4.0.3
-      '@csstools/postcss-progressive-custom-properties': 5.1.5(postcss@8.5.34)
-      '@csstools/utilities': 3.0.0(postcss@8.5.34)
-      postcss: 8.5.34
+      '@csstools/postcss-progressive-custom-properties': 5.1.5(postcss@8.5.35)
+      '@csstools/utilities': 3.0.0(postcss@8.5.35)
+      postcss: 8.5.35
 
-  '@csstools/postcss-scope-pseudo-class@5.0.0(postcss@8.5.34)':
+  '@csstools/postcss-scope-pseudo-class@5.0.0(postcss@8.5.35)':
     dependencies:
-      postcss: 8.5.34
-      postcss-selector-parser: 7.1.7
+      postcss: 8.5.35
+      postcss-selector-parser: 7.2.1
 
-  '@csstools/postcss-sign-functions@2.0.10(postcss@8.5.34)':
-    dependencies:
-      '@csstools/css-calc': 3.4.4(@csstools/css-parser-algorithms@4.0.3(@csstools/css-tokenizer@4.0.3))(@csstools/css-tokenizer@4.0.3)
-      '@csstools/css-parser-algorithms': 4.0.3(@csstools/css-tokenizer@4.0.3)
-      '@csstools/css-tokenizer': 4.0.3
-      postcss: 8.5.34
-
-  '@csstools/postcss-stepped-value-functions@5.0.10(postcss@8.5.34)':
+  '@csstools/postcss-sign-functions@2.0.10(postcss@8.5.35)':
     dependencies:
       '@csstools/css-calc': 3.4.4(@csstools/css-parser-algorithms@4.0.3(@csstools/css-tokenizer@4.0.3))(@csstools/css-tokenizer@4.0.3)
       '@csstools/css-parser-algorithms': 4.0.3(@csstools/css-tokenizer@4.0.3)
       '@csstools/css-tokenizer': 4.0.3
-      postcss: 8.5.34
+      postcss: 8.5.35
 
-  '@csstools/postcss-syntax-descriptor-syntax-production@2.0.2(postcss@8.5.34)':
+  '@csstools/postcss-stepped-value-functions@5.0.10(postcss@8.5.35)':
+    dependencies:
+      '@csstools/css-calc': 3.4.4(@csstools/css-parser-algorithms@4.0.3(@csstools/css-tokenizer@4.0.3))(@csstools/css-tokenizer@4.0.3)
+      '@csstools/css-parser-algorithms': 4.0.3(@csstools/css-tokenizer@4.0.3)
+      '@csstools/css-tokenizer': 4.0.3
+      postcss: 8.5.35
+
+  '@csstools/postcss-syntax-descriptor-syntax-production@2.0.2(postcss@8.5.35)':
     dependencies:
       '@csstools/css-tokenizer': 4.0.3
-      postcss: 8.5.34
+      postcss: 8.5.35
 
-  '@csstools/postcss-system-ui-font-family@2.0.4(postcss@8.5.34)':
+  '@csstools/postcss-system-ui-font-family@2.0.4(postcss@8.5.35)':
     dependencies:
       '@csstools/css-parser-algorithms': 4.0.3(@csstools/css-tokenizer@4.0.3)
       '@csstools/css-tokenizer': 4.0.3
-      postcss: 8.5.34
+      postcss: 8.5.35
 
-  '@csstools/postcss-text-decoration-shorthand@5.0.8(postcss@8.5.34)':
+  '@csstools/postcss-text-decoration-shorthand@5.0.8(postcss@8.5.35)':
     dependencies:
       '@csstools/color-helpers': 6.1.3
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-value-parser: 4.2.0
 
-  '@csstools/postcss-trigonometric-functions@5.0.10(postcss@8.5.34)':
+  '@csstools/postcss-trigonometric-functions@5.0.10(postcss@8.5.35)':
     dependencies:
       '@csstools/css-calc': 3.4.4(@csstools/css-parser-algorithms@4.0.3(@csstools/css-tokenizer@4.0.3))(@csstools/css-tokenizer@4.0.3)
       '@csstools/css-parser-algorithms': 4.0.3(@csstools/css-tokenizer@4.0.3)
       '@csstools/css-tokenizer': 4.0.3
-      postcss: 8.5.34
+      postcss: 8.5.35
 
-  '@csstools/postcss-unset-value@5.0.0(postcss@8.5.34)':
+  '@csstools/postcss-unset-value@5.0.0(postcss@8.5.35)':
     dependencies:
-      postcss: 8.5.34
-
-  '@csstools/selector-resolve-nested@4.0.2(postcss-selector-parser@7.1.7)':
-    dependencies:
-      postcss-selector-parser: 7.1.7
+      postcss: 8.5.35
 
   '@csstools/selector-resolve-nested@4.0.2(postcss-selector-parser@7.2.1)':
     dependencies:
       postcss-selector-parser: 7.2.1
 
-  '@csstools/selector-specificity@6.0.1(postcss-selector-parser@7.1.7)':
-    dependencies:
-      postcss-selector-parser: 7.1.7
-
   '@csstools/selector-specificity@6.0.1(postcss-selector-parser@7.2.1)':
     dependencies:
       postcss-selector-parser: 7.2.1
 
-  '@csstools/utilities-for-private-properties@1.0.1(@csstools/css-parser-algorithms@4.0.3(@csstools/css-tokenizer@4.0.3))(@csstools/css-tokenizer@4.0.3)(postcss@8.5.34)':
+  '@csstools/utilities-for-private-properties@1.0.1(@csstools/css-parser-algorithms@4.0.3(@csstools/css-tokenizer@4.0.3))(@csstools/css-tokenizer@4.0.3)(postcss@8.5.35)':
     dependencies:
       '@csstools/css-parser-algorithms': 4.0.3(@csstools/css-tokenizer@4.0.3)
       '@csstools/css-tokenizer': 4.0.3
       '@csstools/generate-idents': 1.0.0
-      '@csstools/utilities-for-property-registrations': 1.0.0(@csstools/css-parser-algorithms@4.0.3(@csstools/css-tokenizer@4.0.3))(@csstools/css-tokenizer@4.0.3)(postcss@8.5.34)
-      postcss: 8.5.34
+      '@csstools/utilities-for-property-registrations': 1.0.0(@csstools/css-parser-algorithms@4.0.3(@csstools/css-tokenizer@4.0.3))(@csstools/css-tokenizer@4.0.3)(postcss@8.5.35)
+      postcss: 8.5.35
 
-  '@csstools/utilities-for-property-registrations@1.0.0(@csstools/css-parser-algorithms@4.0.3(@csstools/css-tokenizer@4.0.3))(@csstools/css-tokenizer@4.0.3)(postcss@8.5.34)':
+  '@csstools/utilities-for-property-registrations@1.0.0(@csstools/css-parser-algorithms@4.0.3(@csstools/css-tokenizer@4.0.3))(@csstools/css-tokenizer@4.0.3)(postcss@8.5.35)':
     dependencies:
       '@csstools/css-parser-algorithms': 4.0.3(@csstools/css-tokenizer@4.0.3)
       '@csstools/css-tokenizer': 4.0.3
-      postcss: 8.5.34
+      postcss: 8.5.35
 
-  '@csstools/utilities@3.0.0(postcss@8.5.34)':
+  '@csstools/utilities@3.0.0(postcss@8.5.35)':
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
 
   '@cyberalien/svg-utils@1.2.21':
     dependencies:
@@ -11827,68 +11831,68 @@ snapshots:
 
   '@ota-meshi/ast-token-store@0.3.0': {}
 
-  '@oxc-parser/binding-android-arm-eabi@0.160.0':
+  '@oxc-parser/binding-android-arm-eabi@0.162.0':
     optional: true
 
-  '@oxc-parser/binding-android-arm64@0.160.0':
+  '@oxc-parser/binding-android-arm64@0.162.0':
     optional: true
 
-  '@oxc-parser/binding-darwin-arm64@0.160.0':
+  '@oxc-parser/binding-darwin-arm64@0.162.0':
     optional: true
 
-  '@oxc-parser/binding-darwin-x64@0.160.0':
+  '@oxc-parser/binding-darwin-x64@0.162.0':
     optional: true
 
-  '@oxc-parser/binding-freebsd-x64@0.160.0':
+  '@oxc-parser/binding-freebsd-x64@0.162.0':
     optional: true
 
-  '@oxc-parser/binding-linux-arm-gnueabihf@0.160.0':
+  '@oxc-parser/binding-linux-arm-gnueabihf@0.162.0':
     optional: true
 
-  '@oxc-parser/binding-linux-arm-musleabihf@0.160.0':
+  '@oxc-parser/binding-linux-arm-musleabihf@0.162.0':
     optional: true
 
-  '@oxc-parser/binding-linux-arm64-gnu@0.160.0':
+  '@oxc-parser/binding-linux-arm64-gnu@0.162.0':
     optional: true
 
-  '@oxc-parser/binding-linux-arm64-musl@0.160.0':
+  '@oxc-parser/binding-linux-arm64-musl@0.162.0':
     optional: true
 
-  '@oxc-parser/binding-linux-ppc64-gnu@0.160.0':
+  '@oxc-parser/binding-linux-ppc64-gnu@0.162.0':
     optional: true
 
-  '@oxc-parser/binding-linux-riscv64-gnu@0.160.0':
+  '@oxc-parser/binding-linux-riscv64-gnu@0.162.0':
     optional: true
 
-  '@oxc-parser/binding-linux-riscv64-musl@0.160.0':
+  '@oxc-parser/binding-linux-riscv64-musl@0.162.0':
     optional: true
 
-  '@oxc-parser/binding-linux-s390x-gnu@0.160.0':
+  '@oxc-parser/binding-linux-s390x-gnu@0.162.0':
     optional: true
 
-  '@oxc-parser/binding-linux-x64-gnu@0.160.0':
+  '@oxc-parser/binding-linux-x64-gnu@0.162.0':
     optional: true
 
-  '@oxc-parser/binding-linux-x64-musl@0.160.0':
+  '@oxc-parser/binding-linux-x64-musl@0.162.0':
     optional: true
 
-  '@oxc-parser/binding-openharmony-arm64@0.160.0':
+  '@oxc-parser/binding-openharmony-arm64@0.162.0':
     optional: true
 
-  '@oxc-parser/binding-win32-arm64-msvc@0.160.0':
+  '@oxc-parser/binding-win32-arm64-msvc@0.162.0':
     optional: true
 
-  '@oxc-parser/binding-win32-ia32-msvc@0.160.0':
+  '@oxc-parser/binding-win32-ia32-msvc@0.162.0':
     optional: true
 
-  '@oxc-parser/binding-win32-x64-msvc@0.160.0':
+  '@oxc-parser/binding-win32-x64-msvc@0.162.0':
     optional: true
 
   '@oxc-project/types@0.156.0': {}
 
   '@oxc-project/types@0.158.0': {}
 
-  '@oxc-project/types@0.160.0': {}
+  '@oxc-project/types@0.162.0': {}
 
   '@oxfmt/binding-android-arm-eabi@0.35.0':
     optional: true
@@ -12437,7 +12441,7 @@ snapshots:
       enhanced-resolve: 5.27.1
       jiti: 2.7.0
       lightningcss: 1.33.0
-      magic-string: 1.4.5
+      magic-string: 1.5.2
       source-map-js: 1.3.0
       tailwindcss: 4.3.5
 
@@ -12864,6 +12868,14 @@ snapshots:
       estree-walker: 2.0.2
       source-map-js: 1.3.0
 
+  '@vue/compiler-core@3.5.48':
+    dependencies:
+      '@babel/parser': 7.29.15
+      '@vue/shared': 3.5.48
+      entities: 7.0.1
+      estree-walker: 2.0.2
+      source-map-js: 1.3.0
+
   '@vue/compiler-dom@3.4.21':
     dependencies:
       '@vue/compiler-core': 3.4.21
@@ -12873,6 +12885,11 @@ snapshots:
     dependencies:
       '@vue/compiler-core': 3.5.46
       '@vue/shared': 3.5.46
+
+  '@vue/compiler-dom@3.5.48':
+    dependencies:
+      '@vue/compiler-core': 3.5.48
+      '@vue/shared': 3.5.48
 
   '@vue/compiler-sfc@3.4.21':
     dependencies:
@@ -12937,6 +12954,8 @@ snapshots:
 
   '@vue/shared@3.5.46': {}
 
+  '@vue/shared@3.5.48': {}
+
   '@weapp-core/logger@3.2.7':
     dependencies:
       consola: 3.4.2
@@ -12951,19 +12970,19 @@ snapshots:
       get-value: 4.1.0
       htmlparser2: 12.0.0
 
-  '@weapp-tailwindcss/css-compat@0.1.5(postcss@8.5.34)':
+  '@weapp-tailwindcss/css-compat@0.1.6(postcss@8.5.35)':
     dependencies:
       '@csstools/css-tokenizer': 4.0.3
-      '@csstools/selector-specificity': 6.0.1(postcss-selector-parser@7.1.7)
-      postcss: 8.5.34
-      postcss-selector-parser: 7.1.7
+      '@csstools/selector-specificity': 6.0.1(postcss-selector-parser@7.2.1)
+      postcss: 8.5.35
+      postcss-selector-parser: 7.2.1
 
-  '@weapp-tailwindcss/engine@0.1.9(tailwindcss@4.3.5)':
+  '@weapp-tailwindcss/engine@0.1.10(tailwindcss@4.3.5)':
     dependencies:
       '@tailwindcss/node': 4.3.5
       '@tailwindcss/oxide': 4.3.5
       '@weapp-tailwindcss/source-scan': 0.1.2
-      postcss: 8.5.34
+      postcss: 8.5.35
     optionalDependencies:
       tailwindcss: 4.3.5
 
@@ -12982,68 +13001,68 @@ snapshots:
       '@weapp-tailwindcss/runtime': 0.1.11
       tailwind-merge: 3.7.0
 
-  '@weapp-tailwindcss/native-darwin-arm64@5.8.0':
+  '@weapp-tailwindcss/native-darwin-arm64@5.8.2':
     optional: true
 
-  '@weapp-tailwindcss/native-darwin-x64@5.8.0':
+  '@weapp-tailwindcss/native-darwin-x64@5.8.2':
     optional: true
 
-  '@weapp-tailwindcss/native-linux-arm64-gnu@5.8.0':
+  '@weapp-tailwindcss/native-linux-arm64-gnu@5.8.2':
     optional: true
 
-  '@weapp-tailwindcss/native-linux-arm64-musl@5.8.0':
+  '@weapp-tailwindcss/native-linux-arm64-musl@5.8.2':
     optional: true
 
-  '@weapp-tailwindcss/native-linux-x64-gnu@5.8.0':
+  '@weapp-tailwindcss/native-linux-x64-gnu@5.8.2':
     optional: true
 
-  '@weapp-tailwindcss/native-linux-x64-musl@5.8.0':
+  '@weapp-tailwindcss/native-linux-x64-musl@5.8.2':
     optional: true
 
-  '@weapp-tailwindcss/native-win32-arm64-msvc@5.8.0':
+  '@weapp-tailwindcss/native-win32-arm64-msvc@5.8.2':
     optional: true
 
-  '@weapp-tailwindcss/native-win32-x64-msvc@5.8.0':
+  '@weapp-tailwindcss/native-win32-x64-msvc@5.8.2':
     optional: true
 
-  '@weapp-tailwindcss/postcss-calc@1.0.16(postcss@8.5.34)':
+  '@weapp-tailwindcss/postcss-calc@1.0.17(postcss@8.5.35)':
     dependencies:
-      postcss: 8.5.34
-      postcss-selector-parser: 7.1.7
+      postcss: 8.5.35
+      postcss-selector-parser: 7.2.1
       postcss-value-parser: 4.2.0
 
-  '@weapp-tailwindcss/postcss@4.1.0(jiti@2.7.0)(lightningcss@1.33.0)(tailwindcss@4.3.5)(yaml@2.9.1)':
+  '@weapp-tailwindcss/postcss@4.1.2(jiti@2.7.0)(lightningcss@1.33.0)(tailwindcss@4.3.5)(yaml@2.9.1)':
     dependencies:
       '@csstools/css-color-parser': 4.2.8(@csstools/css-parser-algorithms@4.0.3(@csstools/css-tokenizer@4.0.3))(@csstools/css-tokenizer@4.0.3)
       '@csstools/css-parser-algorithms': 4.0.3(@csstools/css-tokenizer@4.0.3)
       '@csstools/css-tokenizer': 4.0.3
-      '@weapp-tailwindcss/css-compat': 0.1.5(postcss@8.5.34)
-      '@weapp-tailwindcss/engine': 0.1.9(tailwindcss@4.3.5)
+      '@weapp-tailwindcss/css-compat': 0.1.6(postcss@8.5.35)
+      '@weapp-tailwindcss/engine': 0.1.10(tailwindcss@4.3.5)
       '@weapp-tailwindcss/escape': 0.0.2
-      '@weapp-tailwindcss/postcss-calc': 1.0.16(postcss@8.5.34)
+      '@weapp-tailwindcss/postcss-calc': 1.0.17(postcss@8.5.35)
       '@weapp-tailwindcss/shared': 2.0.5
       '@weapp-tailwindcss/source-scan': 0.1.2
-      autoprefixer: 10.7.1(postcss@8.5.34)
-      lru-cache: 11.5.3
-      postcss: 8.5.34
-      postcss-load-config: 6.0.1(jiti@2.7.0)(postcss@8.5.34)(yaml@2.9.1)
-      postcss-preset-env: 11.6.3(postcss@8.5.34)
-      postcss-pxtrans: 1.1.0(postcss@8.5.34)
-      postcss-rem-to-responsive-pixel: 7.0.9(postcss@8.5.34)
-      postcss-rule-unit-converter: 0.3.0(postcss@8.5.34)
-      postcss-scss: 4.0.9(postcss@8.5.34)
-      postcss-selector-parser: 7.1.7
+      autoprefixer: 10.7.1(postcss@8.5.35)
+      lru-cache: 11.6.0
+      postcss: 8.5.35
+      postcss-load-config: 6.0.1(jiti@2.7.0)(postcss@8.5.35)(yaml@2.9.1)
+      postcss-preset-env: 11.6.3(postcss@8.5.35)
+      postcss-pxtrans: 1.1.0(postcss@8.5.35)
+      postcss-rem-to-responsive-pixel: 7.0.9(postcss@8.5.35)
+      postcss-rule-unit-converter: 0.3.0(postcss@8.5.35)
+      postcss-scss: 4.0.9(postcss@8.5.35)
+      postcss-selector-parser: 7.2.1
       postcss-value-parser: 4.2.0
       tailwindcss-config: 2.0.9(tailwindcss@4.3.5)
     optionalDependencies:
-      '@weapp-tailwindcss/native-darwin-arm64': 5.8.0
-      '@weapp-tailwindcss/native-darwin-x64': 5.8.0
-      '@weapp-tailwindcss/native-linux-arm64-gnu': 5.8.0
-      '@weapp-tailwindcss/native-linux-arm64-musl': 5.8.0
-      '@weapp-tailwindcss/native-linux-x64-gnu': 5.8.0
-      '@weapp-tailwindcss/native-linux-x64-musl': 5.8.0
-      '@weapp-tailwindcss/native-win32-arm64-msvc': 5.8.0
-      '@weapp-tailwindcss/native-win32-x64-msvc': 5.8.0
+      '@weapp-tailwindcss/native-darwin-arm64': 5.8.2
+      '@weapp-tailwindcss/native-darwin-x64': 5.8.2
+      '@weapp-tailwindcss/native-linux-arm64-gnu': 5.8.2
+      '@weapp-tailwindcss/native-linux-arm64-musl': 5.8.2
+      '@weapp-tailwindcss/native-linux-x64-gnu': 5.8.2
+      '@weapp-tailwindcss/native-linux-x64-musl': 5.8.2
+      '@weapp-tailwindcss/native-win32-arm64-msvc': 5.8.2
+      '@weapp-tailwindcss/native-win32-x64-msvc': 5.8.2
       lightningcss: 1.33.0
     transitivePeerDependencies:
       - jiti
@@ -13205,6 +13224,15 @@ snapshots:
       fraction.js: 5.3.4
       picocolors: 1.1.1
       postcss: 8.5.34
+      postcss-value-parser: 4.2.0
+
+  autoprefixer@10.7.1(postcss@8.5.35):
+    dependencies:
+      browserslist: 4.29.6
+      caniuse-lite: 1.0.30001829
+      fraction.js: 5.3.4
+      picocolors: 1.1.1
+      postcss: 8.5.35
       postcss-value-parser: 4.2.0
 
   babel-plugin-polyfill-corejs2@0.4.17(@babel/core@7.25.2(supports-color@10.2.2))(supports-color@10.2.2):
@@ -13511,10 +13539,10 @@ snapshots:
       shebang-command: 2.0.0
       which: 2.0.2
 
-  css-blank-pseudo@8.0.2(postcss@8.5.34):
+  css-blank-pseudo@8.0.2(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
-      postcss-selector-parser: 7.1.7
+      postcss: 8.5.35
+      postcss-selector-parser: 7.2.1
 
   css-font-size-keywords@1.0.0: {}
 
@@ -13524,18 +13552,18 @@ snapshots:
 
   css-font-weight-keywords@1.0.0: {}
 
-  css-has-pseudo@8.0.2(postcss@8.5.34):
+  css-has-pseudo@8.0.2(postcss@8.5.35):
     dependencies:
-      '@csstools/selector-specificity': 6.0.1(postcss-selector-parser@7.1.7)
-      postcss: 8.5.34
-      postcss-selector-parser: 7.1.7
+      '@csstools/selector-specificity': 6.0.1(postcss-selector-parser@7.2.1)
+      postcss: 8.5.35
+      postcss-selector-parser: 7.2.1
       postcss-value-parser: 4.2.0
 
   css-list-helpers@2.0.0: {}
 
-  css-prefers-color-scheme@11.0.1(postcss@8.5.34):
+  css-prefers-color-scheme@11.0.1(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
 
   css-select@6.0.0:
     dependencies:
@@ -14897,9 +14925,9 @@ snapshots:
 
   longest-streak@3.1.0: {}
 
-  lru-cache@11.5.3: {}
-
   lru-cache@11.5.4: {}
+
+  lru-cache@11.6.0: {}
 
   lru-cache@5.1.1:
     dependencies:
@@ -14914,6 +14942,10 @@ snapshots:
       '@jridgewell/sourcemap-codec': 1.6.0
 
   magic-string@1.4.5:
+    dependencies:
+      '@jridgewell/sourcemap-codec': 1.6.0
+
+  magic-string@1.5.2:
     dependencies:
       '@jridgewell/sourcemap-codec': 1.6.0
 
@@ -15531,34 +15563,34 @@ snapshots:
     dependencies:
       lcid: 3.1.1
 
-  oxc-parser@0.160.0:
+  oxc-parser@0.162.0:
     dependencies:
-      '@oxc-project/types': 0.160.0
+      '@oxc-project/types': 0.162.0
     optionalDependencies:
-      '@oxc-parser/binding-android-arm-eabi': 0.160.0
-      '@oxc-parser/binding-android-arm64': 0.160.0
-      '@oxc-parser/binding-darwin-arm64': 0.160.0
-      '@oxc-parser/binding-darwin-x64': 0.160.0
-      '@oxc-parser/binding-freebsd-x64': 0.160.0
-      '@oxc-parser/binding-linux-arm-gnueabihf': 0.160.0
-      '@oxc-parser/binding-linux-arm-musleabihf': 0.160.0
-      '@oxc-parser/binding-linux-arm64-gnu': 0.160.0
-      '@oxc-parser/binding-linux-arm64-musl': 0.160.0
-      '@oxc-parser/binding-linux-ppc64-gnu': 0.160.0
-      '@oxc-parser/binding-linux-riscv64-gnu': 0.160.0
-      '@oxc-parser/binding-linux-riscv64-musl': 0.160.0
-      '@oxc-parser/binding-linux-s390x-gnu': 0.160.0
-      '@oxc-parser/binding-linux-x64-gnu': 0.160.0
-      '@oxc-parser/binding-linux-x64-musl': 0.160.0
-      '@oxc-parser/binding-openharmony-arm64': 0.160.0
-      '@oxc-parser/binding-win32-arm64-msvc': 0.160.0
-      '@oxc-parser/binding-win32-ia32-msvc': 0.160.0
-      '@oxc-parser/binding-win32-x64-msvc': 0.160.0
+      '@oxc-parser/binding-android-arm-eabi': 0.162.0
+      '@oxc-parser/binding-android-arm64': 0.162.0
+      '@oxc-parser/binding-darwin-arm64': 0.162.0
+      '@oxc-parser/binding-darwin-x64': 0.162.0
+      '@oxc-parser/binding-freebsd-x64': 0.162.0
+      '@oxc-parser/binding-linux-arm-gnueabihf': 0.162.0
+      '@oxc-parser/binding-linux-arm-musleabihf': 0.162.0
+      '@oxc-parser/binding-linux-arm64-gnu': 0.162.0
+      '@oxc-parser/binding-linux-arm64-musl': 0.162.0
+      '@oxc-parser/binding-linux-ppc64-gnu': 0.162.0
+      '@oxc-parser/binding-linux-riscv64-gnu': 0.162.0
+      '@oxc-parser/binding-linux-riscv64-musl': 0.162.0
+      '@oxc-parser/binding-linux-s390x-gnu': 0.162.0
+      '@oxc-parser/binding-linux-x64-gnu': 0.162.0
+      '@oxc-parser/binding-linux-x64-musl': 0.162.0
+      '@oxc-parser/binding-openharmony-arm64': 0.162.0
+      '@oxc-parser/binding-win32-arm64-msvc': 0.162.0
+      '@oxc-parser/binding-win32-ia32-msvc': 0.162.0
+      '@oxc-parser/binding-win32-x64-msvc': 0.162.0
 
-  oxc-walker@1.1.1(@oxc-project/types@0.158.0)(oxc-parser@0.160.0)(rolldown@1.3.2):
+  oxc-walker@1.1.1(@oxc-project/types@0.162.0)(oxc-parser@0.162.0)(rolldown@1.3.2):
     optionalDependencies:
-      '@oxc-project/types': 0.158.0
-      oxc-parser: 0.160.0
+      '@oxc-project/types': 0.162.0
+      oxc-parser: 0.162.0
       rolldown: 1.3.2
 
   oxfmt@0.35.0:
@@ -15768,91 +15800,91 @@ snapshots:
     dependencies:
       yaml: 2.9.1
 
-  postcss-attribute-case-insensitive@8.0.2(postcss@8.5.34):
+  postcss-attribute-case-insensitive@8.0.2(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
-      postcss-selector-parser: 7.1.7
+      postcss: 8.5.35
+      postcss-selector-parser: 7.2.1
 
-  postcss-clamp@4.1.0(postcss@8.5.34):
+  postcss-clamp@4.1.0(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-value-parser: 4.2.0
 
-  postcss-color-functional-notation@8.0.17(postcss@8.5.34):
+  postcss-color-functional-notation@8.0.17(postcss@8.5.35):
     dependencies:
       '@csstools/css-color-parser': 4.2.8(@csstools/css-parser-algorithms@4.0.3(@csstools/css-tokenizer@4.0.3))(@csstools/css-tokenizer@4.0.3)
       '@csstools/css-parser-algorithms': 4.0.3(@csstools/css-tokenizer@4.0.3)
       '@csstools/css-tokenizer': 4.0.3
-      '@csstools/postcss-progressive-custom-properties': 5.1.5(postcss@8.5.34)
-      '@csstools/utilities': 3.0.0(postcss@8.5.34)
-      postcss: 8.5.34
+      '@csstools/postcss-progressive-custom-properties': 5.1.5(postcss@8.5.35)
+      '@csstools/utilities': 3.0.0(postcss@8.5.35)
+      postcss: 8.5.35
 
-  postcss-color-hex-alpha@11.0.1(postcss@8.5.34):
+  postcss-color-hex-alpha@11.0.1(postcss@8.5.35):
     dependencies:
-      '@csstools/utilities': 3.0.0(postcss@8.5.34)
-      postcss: 8.5.34
+      '@csstools/utilities': 3.0.0(postcss@8.5.35)
+      postcss: 8.5.35
       postcss-value-parser: 4.2.0
 
-  postcss-color-rebeccapurple@11.0.1(postcss@8.5.34):
+  postcss-color-rebeccapurple@11.0.1(postcss@8.5.35):
     dependencies:
-      '@csstools/utilities': 3.0.0(postcss@8.5.34)
-      postcss: 8.5.34
+      '@csstools/utilities': 3.0.0(postcss@8.5.35)
+      postcss: 8.5.35
       postcss-value-parser: 4.2.0
 
-  postcss-custom-media@12.0.4(postcss@8.5.34):
+  postcss-custom-media@12.0.4(postcss@8.5.35):
     dependencies:
       '@csstools/cascade-layer-name-parser': 3.0.3(@csstools/css-parser-algorithms@4.0.3(@csstools/css-tokenizer@4.0.3))(@csstools/css-tokenizer@4.0.3)
       '@csstools/css-parser-algorithms': 4.0.3(@csstools/css-tokenizer@4.0.3)
       '@csstools/css-tokenizer': 4.0.3
       '@csstools/media-query-list-parser': 5.0.3(@csstools/css-parser-algorithms@4.0.3(@csstools/css-tokenizer@4.0.3))(@csstools/css-tokenizer@4.0.3)
-      postcss: 8.5.34
+      postcss: 8.5.35
 
-  postcss-custom-properties@15.0.5(postcss@8.5.34):
+  postcss-custom-properties@15.0.5(postcss@8.5.35):
     dependencies:
       '@csstools/cascade-layer-name-parser': 3.0.3(@csstools/css-parser-algorithms@4.0.3(@csstools/css-tokenizer@4.0.3))(@csstools/css-tokenizer@4.0.3)
       '@csstools/css-parser-algorithms': 4.0.3(@csstools/css-tokenizer@4.0.3)
       '@csstools/css-tokenizer': 4.0.3
-      '@csstools/utilities': 3.0.0(postcss@8.5.34)
-      postcss: 8.5.34
+      '@csstools/utilities': 3.0.0(postcss@8.5.35)
+      postcss: 8.5.35
       postcss-value-parser: 4.2.0
 
-  postcss-custom-selectors@9.0.5(postcss@8.5.34):
+  postcss-custom-selectors@9.0.5(postcss@8.5.35):
     dependencies:
       '@csstools/cascade-layer-name-parser': 3.0.3(@csstools/css-parser-algorithms@4.0.3(@csstools/css-tokenizer@4.0.3))(@csstools/css-tokenizer@4.0.3)
       '@csstools/css-parser-algorithms': 4.0.3(@csstools/css-tokenizer@4.0.3)
       '@csstools/css-tokenizer': 4.0.3
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-selector-parser: 7.2.1
 
-  postcss-dir-pseudo-class@10.0.0(postcss@8.5.34):
+  postcss-dir-pseudo-class@10.0.0(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
-      postcss-selector-parser: 7.1.7
+      postcss: 8.5.35
+      postcss-selector-parser: 7.2.1
 
-  postcss-double-position-gradients@7.0.6(postcss@8.5.34):
+  postcss-double-position-gradients@7.0.6(postcss@8.5.35):
     dependencies:
-      '@csstools/postcss-progressive-custom-properties': 5.1.5(postcss@8.5.34)
-      '@csstools/utilities': 3.0.0(postcss@8.5.34)
-      postcss: 8.5.34
+      '@csstools/postcss-progressive-custom-properties': 5.1.5(postcss@8.5.35)
+      '@csstools/utilities': 3.0.0(postcss@8.5.35)
+      postcss: 8.5.35
       postcss-value-parser: 4.2.0
 
-  postcss-focus-visible@11.0.0(postcss@8.5.34):
+  postcss-focus-visible@11.0.0(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
-      postcss-selector-parser: 7.1.7
+      postcss: 8.5.35
+      postcss-selector-parser: 7.2.1
 
-  postcss-focus-within@10.0.1(postcss@8.5.34):
+  postcss-focus-within@10.0.1(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
-      postcss-selector-parser: 7.1.7
+      postcss: 8.5.35
+      postcss-selector-parser: 7.2.1
 
-  postcss-font-variant@5.0.0(postcss@8.5.34):
+  postcss-font-variant@5.0.0(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
 
-  postcss-gap-properties@7.0.0(postcss@8.5.34):
+  postcss-gap-properties@7.0.0(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
 
   postcss-html@2.0.1(postcss@8.5.34):
     dependencies:
@@ -15861,10 +15893,10 @@ snapshots:
       postcss: 8.5.34
       postcss-safe-parser: 7.1.0(postcss@8.5.34)
 
-  postcss-image-set-function@8.0.2(postcss@8.5.34):
+  postcss-image-set-function@8.0.2(postcss@8.5.35):
     dependencies:
-      '@csstools/utilities': 3.0.0(postcss@8.5.34)
-      postcss: 8.5.34
+      '@csstools/utilities': 3.0.0(postcss@8.5.35)
+      postcss: 8.5.35
       postcss-value-parser: 4.2.0
 
   postcss-import@14.1.0(postcss@8.5.34):
@@ -15874,14 +15906,14 @@ snapshots:
       read-cache: 1.0.2
       resolve: 1.22.8
 
-  postcss-lab-function@8.0.17(postcss@8.5.34):
+  postcss-lab-function@8.0.17(postcss@8.5.35):
     dependencies:
       '@csstools/css-color-parser': 4.2.8(@csstools/css-parser-algorithms@4.0.3(@csstools/css-tokenizer@4.0.3))(@csstools/css-tokenizer@4.0.3)
       '@csstools/css-parser-algorithms': 4.0.3(@csstools/css-tokenizer@4.0.3)
       '@csstools/css-tokenizer': 4.0.3
-      '@csstools/postcss-progressive-custom-properties': 5.1.5(postcss@8.5.34)
-      '@csstools/utilities': 3.0.0(postcss@8.5.34)
-      postcss: 8.5.34
+      '@csstools/postcss-progressive-custom-properties': 5.1.5(postcss@8.5.35)
+      '@csstools/utilities': 3.0.0(postcss@8.5.35)
+      postcss: 8.5.35
 
   postcss-load-config@3.1.4(postcss@8.5.34):
     dependencies:
@@ -15890,17 +15922,17 @@ snapshots:
     optionalDependencies:
       postcss: 8.5.34
 
-  postcss-load-config@6.0.1(jiti@2.7.0)(postcss@8.5.34)(yaml@2.9.1):
+  postcss-load-config@6.0.1(jiti@2.7.0)(postcss@8.5.35)(yaml@2.9.1):
     dependencies:
       lilconfig: 3.1.5
     optionalDependencies:
       jiti: 2.7.0
-      postcss: 8.5.34
+      postcss: 8.5.35
       yaml: 2.9.1
 
-  postcss-logical@9.0.2(postcss@8.5.34):
+  postcss-logical@9.0.2(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-value-parser: 4.2.0
 
   postcss-modules-extract-imports@3.1.0(postcss@8.5.34):
@@ -15941,144 +15973,144 @@ snapshots:
       postcss: 8.5.34
       postcss-selector-parser: 7.2.1
 
-  postcss-nesting@14.0.3(postcss@8.5.34):
+  postcss-nesting@14.0.3(postcss@8.5.35):
     dependencies:
-      '@csstools/selector-resolve-nested': 4.0.2(postcss-selector-parser@7.1.7)
-      '@csstools/selector-specificity': 6.0.1(postcss-selector-parser@7.1.7)
-      postcss: 8.5.34
-      postcss-selector-parser: 7.1.7
+      '@csstools/selector-resolve-nested': 4.0.2(postcss-selector-parser@7.2.1)
+      '@csstools/selector-specificity': 6.0.1(postcss-selector-parser@7.2.1)
+      postcss: 8.5.35
+      postcss-selector-parser: 7.2.1
 
-  postcss-opacity-percentage@3.0.0(postcss@8.5.34):
+  postcss-opacity-percentage@3.0.0(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
 
-  postcss-overflow-shorthand@7.0.1(postcss@8.5.34):
+  postcss-overflow-shorthand@7.0.1(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-value-parser: 4.2.0
 
-  postcss-page-break@3.0.4(postcss@8.5.34):
+  postcss-page-break@3.0.4(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
 
-  postcss-place@11.0.1(postcss@8.5.34):
+  postcss-place@11.0.1(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-value-parser: 4.2.0
 
-  postcss-plugin-shared@1.2.0(postcss@8.5.34):
+  postcss-plugin-shared@1.2.0(postcss@8.5.35):
     dependencies:
       defu: 6.1.7
-      postcss: 8.5.34
+      postcss: 8.5.35
 
-  postcss-preset-env@11.6.3(postcss@8.5.34):
+  postcss-preset-env@11.6.3(postcss@8.5.35):
     dependencies:
-      '@csstools/postcss-alpha-function': 2.0.17(postcss@8.5.34)
-      '@csstools/postcss-cascade-layers': 6.0.2(postcss@8.5.34)
-      '@csstools/postcss-color-function': 5.0.16(postcss@8.5.34)
-      '@csstools/postcss-color-function-display-p3-linear': 2.0.17(postcss@8.5.34)
-      '@csstools/postcss-color-mix-function': 4.0.17(postcss@8.5.34)
-      '@csstools/postcss-color-mix-variadic-function-arguments': 2.0.17(postcss@8.5.34)
-      '@csstools/postcss-container-rule-prelude-list': 1.0.5(postcss@8.5.34)
-      '@csstools/postcss-content-alt-text': 3.0.9(postcss@8.5.34)
-      '@csstools/postcss-contrast-color-function': 3.0.17(postcss@8.5.34)
-      '@csstools/postcss-custom-functions': 1.1.0(postcss@8.5.34)
-      '@csstools/postcss-exponential-functions': 3.0.10(postcss@8.5.34)
-      '@csstools/postcss-fit-tolerance-property': 1.0.1(postcss@8.5.34)
-      '@csstools/postcss-font-format-keywords': 5.0.0(postcss@8.5.34)
-      '@csstools/postcss-font-width-property': 1.0.0(postcss@8.5.34)
-      '@csstools/postcss-gamut-mapping': 3.0.17(postcss@8.5.34)
-      '@csstools/postcss-gradients-interpolation-method': 6.0.17(postcss@8.5.34)
-      '@csstools/postcss-hwb-function': 5.0.17(postcss@8.5.34)
-      '@csstools/postcss-ic-unit': 5.0.6(postcss@8.5.34)
-      '@csstools/postcss-image-function': 1.0.8(postcss@8.5.34)
-      '@csstools/postcss-initial': 3.0.0(postcss@8.5.34)
-      '@csstools/postcss-is-pseudo-class': 6.0.3(postcss@8.5.34)
-      '@csstools/postcss-light-dark-function': 3.0.9(postcss@8.5.34)
-      '@csstools/postcss-logical-float-and-clear': 4.0.0(postcss@8.5.34)
-      '@csstools/postcss-logical-overflow': 3.0.0(postcss@8.5.34)
-      '@csstools/postcss-logical-overscroll-behavior': 3.0.0(postcss@8.5.34)
-      '@csstools/postcss-logical-resize': 4.0.0(postcss@8.5.34)
-      '@csstools/postcss-logical-viewport-units': 4.0.5(postcss@8.5.34)
-      '@csstools/postcss-media-minmax': 3.0.9(postcss@8.5.34)
-      '@csstools/postcss-media-queries-aspect-ratio-number-values': 4.0.3(postcss@8.5.34)
-      '@csstools/postcss-mixins': 1.2.0(postcss@8.5.34)
-      '@csstools/postcss-nested-calc': 5.0.2(postcss@8.5.34)
-      '@csstools/postcss-normalize-display-values': 5.0.1(postcss@8.5.34)
-      '@csstools/postcss-oklab-function': 5.0.17(postcss@8.5.34)
-      '@csstools/postcss-position-area-property': 2.0.0(postcss@8.5.34)
-      '@csstools/postcss-progressive-custom-properties': 5.1.5(postcss@8.5.34)
-      '@csstools/postcss-property-rule-optional-descriptors': 1.0.0(postcss@8.5.34)
-      '@csstools/postcss-property-rule-prelude-list': 2.0.4(postcss@8.5.34)
-      '@csstools/postcss-random-function': 4.0.6(postcss@8.5.34)
-      '@csstools/postcss-relative-color-syntax': 4.0.17(postcss@8.5.34)
-      '@csstools/postcss-scope-pseudo-class': 5.0.0(postcss@8.5.34)
-      '@csstools/postcss-sign-functions': 2.0.10(postcss@8.5.34)
-      '@csstools/postcss-stepped-value-functions': 5.0.10(postcss@8.5.34)
-      '@csstools/postcss-syntax-descriptor-syntax-production': 2.0.2(postcss@8.5.34)
-      '@csstools/postcss-system-ui-font-family': 2.0.4(postcss@8.5.34)
-      '@csstools/postcss-text-decoration-shorthand': 5.0.8(postcss@8.5.34)
-      '@csstools/postcss-trigonometric-functions': 5.0.10(postcss@8.5.34)
-      '@csstools/postcss-unset-value': 5.0.0(postcss@8.5.34)
-      autoprefixer: 10.7.1(postcss@8.5.34)
+      '@csstools/postcss-alpha-function': 2.0.17(postcss@8.5.35)
+      '@csstools/postcss-cascade-layers': 6.0.2(postcss@8.5.35)
+      '@csstools/postcss-color-function': 5.0.16(postcss@8.5.35)
+      '@csstools/postcss-color-function-display-p3-linear': 2.0.17(postcss@8.5.35)
+      '@csstools/postcss-color-mix-function': 4.0.17(postcss@8.5.35)
+      '@csstools/postcss-color-mix-variadic-function-arguments': 2.0.17(postcss@8.5.35)
+      '@csstools/postcss-container-rule-prelude-list': 1.0.5(postcss@8.5.35)
+      '@csstools/postcss-content-alt-text': 3.0.9(postcss@8.5.35)
+      '@csstools/postcss-contrast-color-function': 3.0.17(postcss@8.5.35)
+      '@csstools/postcss-custom-functions': 1.1.0(postcss@8.5.35)
+      '@csstools/postcss-exponential-functions': 3.0.10(postcss@8.5.35)
+      '@csstools/postcss-fit-tolerance-property': 1.0.1(postcss@8.5.35)
+      '@csstools/postcss-font-format-keywords': 5.0.0(postcss@8.5.35)
+      '@csstools/postcss-font-width-property': 1.0.0(postcss@8.5.35)
+      '@csstools/postcss-gamut-mapping': 3.0.17(postcss@8.5.35)
+      '@csstools/postcss-gradients-interpolation-method': 6.0.17(postcss@8.5.35)
+      '@csstools/postcss-hwb-function': 5.0.17(postcss@8.5.35)
+      '@csstools/postcss-ic-unit': 5.0.6(postcss@8.5.35)
+      '@csstools/postcss-image-function': 1.0.8(postcss@8.5.35)
+      '@csstools/postcss-initial': 3.0.0(postcss@8.5.35)
+      '@csstools/postcss-is-pseudo-class': 6.0.3(postcss@8.5.35)
+      '@csstools/postcss-light-dark-function': 3.0.9(postcss@8.5.35)
+      '@csstools/postcss-logical-float-and-clear': 4.0.0(postcss@8.5.35)
+      '@csstools/postcss-logical-overflow': 3.0.0(postcss@8.5.35)
+      '@csstools/postcss-logical-overscroll-behavior': 3.0.0(postcss@8.5.35)
+      '@csstools/postcss-logical-resize': 4.0.0(postcss@8.5.35)
+      '@csstools/postcss-logical-viewport-units': 4.0.5(postcss@8.5.35)
+      '@csstools/postcss-media-minmax': 3.0.9(postcss@8.5.35)
+      '@csstools/postcss-media-queries-aspect-ratio-number-values': 4.0.3(postcss@8.5.35)
+      '@csstools/postcss-mixins': 1.2.0(postcss@8.5.35)
+      '@csstools/postcss-nested-calc': 5.0.2(postcss@8.5.35)
+      '@csstools/postcss-normalize-display-values': 5.0.1(postcss@8.5.35)
+      '@csstools/postcss-oklab-function': 5.0.17(postcss@8.5.35)
+      '@csstools/postcss-position-area-property': 2.0.0(postcss@8.5.35)
+      '@csstools/postcss-progressive-custom-properties': 5.1.5(postcss@8.5.35)
+      '@csstools/postcss-property-rule-optional-descriptors': 1.0.0(postcss@8.5.35)
+      '@csstools/postcss-property-rule-prelude-list': 2.0.4(postcss@8.5.35)
+      '@csstools/postcss-random-function': 4.0.6(postcss@8.5.35)
+      '@csstools/postcss-relative-color-syntax': 4.0.17(postcss@8.5.35)
+      '@csstools/postcss-scope-pseudo-class': 5.0.0(postcss@8.5.35)
+      '@csstools/postcss-sign-functions': 2.0.10(postcss@8.5.35)
+      '@csstools/postcss-stepped-value-functions': 5.0.10(postcss@8.5.35)
+      '@csstools/postcss-syntax-descriptor-syntax-production': 2.0.2(postcss@8.5.35)
+      '@csstools/postcss-system-ui-font-family': 2.0.4(postcss@8.5.35)
+      '@csstools/postcss-text-decoration-shorthand': 5.0.8(postcss@8.5.35)
+      '@csstools/postcss-trigonometric-functions': 5.0.10(postcss@8.5.35)
+      '@csstools/postcss-unset-value': 5.0.0(postcss@8.5.35)
+      autoprefixer: 10.7.1(postcss@8.5.35)
       browserslist: 4.29.6
-      css-blank-pseudo: 8.0.2(postcss@8.5.34)
-      css-has-pseudo: 8.0.2(postcss@8.5.34)
-      css-prefers-color-scheme: 11.0.1(postcss@8.5.34)
+      css-blank-pseudo: 8.0.2(postcss@8.5.35)
+      css-has-pseudo: 8.0.2(postcss@8.5.35)
+      css-prefers-color-scheme: 11.0.1(postcss@8.5.35)
       cssdb: 8.12.1
-      postcss: 8.5.34
-      postcss-attribute-case-insensitive: 8.0.2(postcss@8.5.34)
-      postcss-clamp: 4.1.0(postcss@8.5.34)
-      postcss-color-functional-notation: 8.0.17(postcss@8.5.34)
-      postcss-color-hex-alpha: 11.0.1(postcss@8.5.34)
-      postcss-color-rebeccapurple: 11.0.1(postcss@8.5.34)
-      postcss-custom-media: 12.0.4(postcss@8.5.34)
-      postcss-custom-properties: 15.0.5(postcss@8.5.34)
-      postcss-custom-selectors: 9.0.5(postcss@8.5.34)
-      postcss-dir-pseudo-class: 10.0.0(postcss@8.5.34)
-      postcss-double-position-gradients: 7.0.6(postcss@8.5.34)
-      postcss-focus-visible: 11.0.0(postcss@8.5.34)
-      postcss-focus-within: 10.0.1(postcss@8.5.34)
-      postcss-font-variant: 5.0.0(postcss@8.5.34)
-      postcss-gap-properties: 7.0.0(postcss@8.5.34)
-      postcss-image-set-function: 8.0.2(postcss@8.5.34)
-      postcss-lab-function: 8.0.17(postcss@8.5.34)
-      postcss-logical: 9.0.2(postcss@8.5.34)
-      postcss-nesting: 14.0.3(postcss@8.5.34)
-      postcss-opacity-percentage: 3.0.0(postcss@8.5.34)
-      postcss-overflow-shorthand: 7.0.1(postcss@8.5.34)
-      postcss-page-break: 3.0.4(postcss@8.5.34)
-      postcss-place: 11.0.1(postcss@8.5.34)
-      postcss-pseudo-class-any-link: 11.0.1(postcss@8.5.34)
-      postcss-replace-overflow-wrap: 4.0.0(postcss@8.5.34)
-      postcss-selector-not: 9.0.0(postcss@8.5.34)
+      postcss: 8.5.35
+      postcss-attribute-case-insensitive: 8.0.2(postcss@8.5.35)
+      postcss-clamp: 4.1.0(postcss@8.5.35)
+      postcss-color-functional-notation: 8.0.17(postcss@8.5.35)
+      postcss-color-hex-alpha: 11.0.1(postcss@8.5.35)
+      postcss-color-rebeccapurple: 11.0.1(postcss@8.5.35)
+      postcss-custom-media: 12.0.4(postcss@8.5.35)
+      postcss-custom-properties: 15.0.5(postcss@8.5.35)
+      postcss-custom-selectors: 9.0.5(postcss@8.5.35)
+      postcss-dir-pseudo-class: 10.0.0(postcss@8.5.35)
+      postcss-double-position-gradients: 7.0.6(postcss@8.5.35)
+      postcss-focus-visible: 11.0.0(postcss@8.5.35)
+      postcss-focus-within: 10.0.1(postcss@8.5.35)
+      postcss-font-variant: 5.0.0(postcss@8.5.35)
+      postcss-gap-properties: 7.0.0(postcss@8.5.35)
+      postcss-image-set-function: 8.0.2(postcss@8.5.35)
+      postcss-lab-function: 8.0.17(postcss@8.5.35)
+      postcss-logical: 9.0.2(postcss@8.5.35)
+      postcss-nesting: 14.0.3(postcss@8.5.35)
+      postcss-opacity-percentage: 3.0.0(postcss@8.5.35)
+      postcss-overflow-shorthand: 7.0.1(postcss@8.5.35)
+      postcss-page-break: 3.0.4(postcss@8.5.35)
+      postcss-place: 11.0.1(postcss@8.5.35)
+      postcss-pseudo-class-any-link: 11.0.1(postcss@8.5.35)
+      postcss-replace-overflow-wrap: 4.0.0(postcss@8.5.35)
+      postcss-selector-not: 9.0.0(postcss@8.5.35)
 
-  postcss-pseudo-class-any-link@11.0.1(postcss@8.5.34):
+  postcss-pseudo-class-any-link@11.0.1(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
-      postcss-selector-parser: 7.1.7
+      postcss: 8.5.35
+      postcss-selector-parser: 7.2.1
 
-  postcss-pxtrans@1.1.0(postcss@8.5.34):
+  postcss-pxtrans@1.1.0(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
-      postcss-plugin-shared: 1.2.0(postcss@8.5.34)
-      postcss-rule-unit-converter: 0.3.0(postcss@8.5.34)
+      postcss: 8.5.35
+      postcss-plugin-shared: 1.2.0(postcss@8.5.35)
+      postcss-rule-unit-converter: 0.3.0(postcss@8.5.35)
 
-  postcss-rem-to-responsive-pixel@7.0.9(postcss@8.5.34):
+  postcss-rem-to-responsive-pixel@7.0.9(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
-      postcss-plugin-shared: 1.2.0(postcss@8.5.34)
-      postcss-rule-unit-converter: 0.3.0(postcss@8.5.34)
+      postcss: 8.5.35
+      postcss-plugin-shared: 1.2.0(postcss@8.5.35)
+      postcss-rule-unit-converter: 0.3.0(postcss@8.5.35)
 
-  postcss-replace-overflow-wrap@4.0.0(postcss@8.5.34):
+  postcss-replace-overflow-wrap@4.0.0(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
 
-  postcss-rule-unit-converter@0.3.0(postcss@8.5.34):
+  postcss-rule-unit-converter@0.3.0(postcss@8.5.35):
     dependencies:
       '@csstools/css-tokenizer': 4.0.2
-      postcss: 8.5.34
-      postcss-plugin-shared: 1.2.0(postcss@8.5.34)
+      postcss: 8.5.35
+      postcss-plugin-shared: 1.2.0(postcss@8.5.35)
 
   postcss-safe-parser@7.1.0(postcss@8.5.34):
     dependencies:
@@ -16088,17 +16120,16 @@ snapshots:
     dependencies:
       postcss: 8.5.34
 
-  postcss-selector-not@9.0.0(postcss@8.5.34):
+  postcss-scss@4.0.9(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
-      postcss-selector-parser: 7.1.7
+      postcss: 8.5.35
+
+  postcss-selector-not@9.0.0(postcss@8.5.35):
+    dependencies:
+      postcss: 8.5.35
+      postcss-selector-parser: 7.2.1
 
   postcss-selector-parser@6.1.2:
-    dependencies:
-      cssesc: 3.0.0
-      util-deprecate: 1.0.2
-
-  postcss-selector-parser@7.1.7:
     dependencies:
       cssesc: 3.0.0
       util-deprecate: 1.0.2
@@ -16122,6 +16153,12 @@ snapshots:
   postcss-value-parser@4.2.0: {}
 
   postcss@8.5.34:
+    dependencies:
+      nanoid: 3.3.20
+      picocolors: 1.1.1
+      source-map-js: 1.3.0
+
+  postcss@8.5.35:
     dependencies:
       nanoid: 3.3.20
       picocolors: 1.1.1
@@ -17034,7 +17071,7 @@ snapshots:
       unplugin: 2.3.11
       unplugin-utils: 0.2.5
 
-  unimport@6.5.0(esbuild@0.28.2)(oxc-parser@0.160.0)(rolldown@1.3.2)(rollup@4.14.3)(vite@5.2.8(@types/node@26.6.11)(lightningcss@1.33.0)(sass@1.108.2)(terser@5.51.2)):
+  unimport@6.5.0(esbuild@0.28.2)(oxc-parser@0.162.0)(rolldown@1.3.2)(rollup@4.14.3)(vite@5.2.8(@types/node@26.6.11)(lightningcss@1.33.0)(sass@1.108.2)(terser@5.51.2)):
     dependencies:
       acorn: 8.19.0
       escape-string-regexp: 5.0.0
@@ -17051,7 +17088,7 @@ snapshots:
       unplugin: 3.7.0(esbuild@0.28.2)(rolldown@1.3.2)(rollup@4.14.3)(vite@5.2.8(@types/node@26.6.11)(lightningcss@1.33.0)(sass@1.108.2)(terser@5.51.2))
       unplugin-utils: 0.3.2
     optionalDependencies:
-      oxc-parser: 0.160.0
+      oxc-parser: 0.162.0
       rolldown: 1.3.2
     transitivePeerDependencies:
       - '@farmfe/core'
@@ -17101,12 +17138,12 @@ snapshots:
       unplugin: 2.3.11
       unplugin-utils: 0.2.5
 
-  unplugin-auto-import@21.1.0(esbuild@0.28.2)(oxc-parser@0.160.0)(rolldown@1.3.2)(rollup@4.14.3)(vite@5.2.8(@types/node@26.6.11)(lightningcss@1.33.0)(sass@1.108.2)(terser@5.51.2)):
+  unplugin-auto-import@21.1.0(esbuild@0.28.2)(oxc-parser@0.162.0)(rolldown@1.3.2)(rollup@4.14.3)(vite@5.2.8(@types/node@26.6.11)(lightningcss@1.33.0)(sass@1.108.2)(terser@5.51.2)):
     dependencies:
       local-pkg: 1.2.1
       magic-string: 1.4.5
       picomatch: 4.0.7
-      unimport: 6.5.0(esbuild@0.28.2)(oxc-parser@0.160.0)(rolldown@1.3.2)(rollup@4.14.3)(vite@5.2.8(@types/node@26.6.11)(lightningcss@1.33.0)(sass@1.108.2)(terser@5.51.2))
+      unimport: 6.5.0(esbuild@0.28.2)(oxc-parser@0.162.0)(rolldown@1.3.2)(rollup@4.14.3)(vite@5.2.8(@types/node@26.6.11)(lightningcss@1.33.0)(sass@1.108.2)(terser@5.51.2))
       unplugin: 3.7.0(esbuild@0.28.2)(rolldown@1.3.2)(rollup@4.14.3)(vite@5.2.8(@types/node@26.6.11)(lightningcss@1.33.0)(sass@1.108.2)(terser@5.51.2))
       unplugin-utils: 0.3.2
     transitivePeerDependencies:
@@ -17292,24 +17329,24 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  weapp-style-injector@1.0.10(vite@5.2.8(@types/node@26.6.11)(lightningcss@1.33.0)(sass@1.108.2)(terser@5.51.2)):
+  weapp-style-injector@1.0.11(vite@5.2.8(@types/node@26.6.11)(lightningcss@1.33.0)(sass@1.108.2)(terser@5.51.2)):
     dependencies:
       '@weapp-tailwindcss/shared': 2.0.5
       micromatch: 4.0.8
     optionalDependencies:
       vite: 5.2.8(@types/node@26.6.11)(lightningcss@1.33.0)(sass@1.108.2)(terser@5.51.2)
 
-  weapp-tailwindcss@5.8.0(@oxc-project/types@0.158.0)(jiti@2.7.0)(lightningcss@1.33.0)(rolldown@1.3.2)(supports-color@10.2.2)(tailwindcss@4.3.5)(vite@5.2.8(@types/node@26.6.11)(lightningcss@1.33.0)(sass@1.108.2)(terser@5.51.2)):
+  weapp-tailwindcss@5.8.2(@oxc-project/types@0.162.0)(jiti@2.7.0)(lightningcss@1.33.0)(rolldown@1.3.2)(supports-color@10.2.2)(tailwindcss@4.3.5)(vite@5.2.8(@types/node@26.6.11)(lightningcss@1.33.0)(sass@1.108.2)(terser@5.51.2)):
     dependencies:
       '@babel/parser': 8.1.3
       '@babel/traverse': 8.1.4
       '@babel/types': 8.1.3
-      '@vue/compiler-dom': 3.5.46
-      '@weapp-tailwindcss/engine': 0.1.9(tailwindcss@4.3.5)
+      '@vue/compiler-dom': 3.5.48
+      '@weapp-tailwindcss/engine': 0.1.10(tailwindcss@4.3.5)
       '@weapp-tailwindcss/env': 0.2.1
       '@weapp-tailwindcss/escape': 0.0.2
       '@weapp-tailwindcss/logger': 2.0.5
-      '@weapp-tailwindcss/postcss': 4.1.0(jiti@2.7.0)(lightningcss@1.33.0)(tailwindcss@4.3.5)(yaml@2.9.1)
+      '@weapp-tailwindcss/postcss': 4.1.2(jiti@2.7.0)(lightningcss@1.33.0)(tailwindcss@4.3.5)(yaml@2.9.1)
       '@weapp-tailwindcss/reset': 0.1.7(tailwindcss@4.3.5)
       '@weapp-tailwindcss/shared': 2.0.5
       '@weapp-tailwindcss/source-scan': 0.1.2
@@ -17319,25 +17356,25 @@ snapshots:
       fast-glob: 3.3.3
       htmlparser2: 12.0.0
       local-pkg: 1.2.1
-      lru-cache: 11.5.3
-      magic-string: 1.4.5
+      lru-cache: 11.6.0
+      magic-string: 1.5.2
       micromatch: 4.0.8
-      oxc-parser: 0.160.0
-      oxc-walker: 1.1.1(@oxc-project/types@0.158.0)(oxc-parser@0.160.0)(rolldown@1.3.2)
+      oxc-parser: 0.162.0
+      oxc-walker: 1.1.1(@oxc-project/types@0.162.0)(oxc-parser@0.162.0)(rolldown@1.3.2)
       rollup: 4.68.2
       semver: 7.8.6
       tailwindcss-config: 2.0.9(tailwindcss@4.3.5)
-      weapp-style-injector: 1.0.10(vite@5.2.8(@types/node@26.6.11)(lightningcss@1.33.0)(sass@1.108.2)(terser@5.51.2))
+      weapp-style-injector: 1.0.11(vite@5.2.8(@types/node@26.6.11)(lightningcss@1.33.0)(sass@1.108.2)(terser@5.51.2))
       yaml: 2.9.1
     optionalDependencies:
-      '@weapp-tailwindcss/native-darwin-arm64': 5.8.0
-      '@weapp-tailwindcss/native-darwin-x64': 5.8.0
-      '@weapp-tailwindcss/native-linux-arm64-gnu': 5.8.0
-      '@weapp-tailwindcss/native-linux-arm64-musl': 5.8.0
-      '@weapp-tailwindcss/native-linux-x64-gnu': 5.8.0
-      '@weapp-tailwindcss/native-linux-x64-musl': 5.8.0
-      '@weapp-tailwindcss/native-win32-arm64-msvc': 5.8.0
-      '@weapp-tailwindcss/native-win32-x64-msvc': 5.8.0
+      '@weapp-tailwindcss/native-darwin-arm64': 5.8.2
+      '@weapp-tailwindcss/native-darwin-x64': 5.8.2
+      '@weapp-tailwindcss/native-linux-arm64-gnu': 5.8.2
+      '@weapp-tailwindcss/native-linux-arm64-musl': 5.8.2
+      '@weapp-tailwindcss/native-linux-x64-gnu': 5.8.2
+      '@weapp-tailwindcss/native-linux-x64-musl': 5.8.2
+      '@weapp-tailwindcss/native-win32-arm64-msvc': 5.8.2
+      '@weapp-tailwindcss/native-win32-x64-msvc': 5.8.2
       tailwindcss: 4.3.5
       vite: 5.2.8(@types/node@26.6.11)(lightningcss@1.33.0)(sass@1.108.2)(terser@5.51.2)
     transitivePeerDependencies:

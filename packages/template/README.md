@@ -138,7 +138,7 @@ uni-app 的兼容性集合不仅包括 `@dcloudio/*`，还包括 `vue`、`vue-i1
 
 ### 当前依赖兼容边界
 
-当前正式版 uni-app 为 `3.0.0-5030420261029002`。Vue、`@vue/runtime-core` 和 `@vue/shared` 固定为 `3.4.21`，与 DCloud 内置编译器及 `@vue/server-renderer` 保持一致；Vite `5.2.8`、Rollup `4.14.3` 沿用官方 UVM 配置。Pinia 保留 `2.2.4`，因为 Pinia 4 要求 Vue `^3.5.11`，高于当前跨端运行时版本。
+当前正式版 uni-app 为 `3.0.0-5030920261208003`，内置编译器为 `5.39`，与 HBuilderX 5.39 匹配。Vue、`@vue/runtime-core` 和 `@vue/shared` 固定为 `3.4.21`，与 DCloud 内置编译器及 `@vue/server-renderer` 保持一致；Vite `5.2.8`、Rollup `4.14.3` 沿用官方 UVM 配置。Pinia 保留 `2.2.4`，因为 Pinia 4 要求 Vue `^3.5.11`，高于当前跨端运行时版本。
 
 `@dcloudio/types` 保留 `3.4.31`，满足当前 `@dcloudio/uni-app` 的精确 peer 版本要求。pnpm 工作区统一使用 `allowBuilds` 管理安装脚本，并通过仅针对 `oxfmt>tinypool` 的 `2.1.2` 补丁覆盖修复格式化工具链的原型污染漏洞。
 

@@ -397,7 +397,7 @@ export function matchesHBuilderX(version, compilerVersion, compilerPackageVersio
   return alpha === compilerAlpha && (numeric === compilerNumeric || numeric.startsWith(`${compilerNumeric}.`))
 }
 
-export async function checkHBuilderX({ executor = createDefaultExecutor(), source, target = 'app', cliPath, checkActive = true } = {}) {
+export async function checkHBuilderX({ executor = createDefaultExecutor(), source, target = 'app', cliPath, checkActive = true, allowVersionMismatch = false } = {}) {
   let compilerVersion
   let compilerPackageVersion
   try {
@@ -419,23 +419,39 @@ export async function checkHBuilderX({ executor = createDefaultExecutor(), sourc
     const version = commandOutput(metadata).trim()
     installed.push({ cli, appPath, version, compatible: metadata.code === 0 && matchesHBuilderX(version, compilerVersion, compilerPackageVersion) })
   }
-  const selected = installed.find(candidate => candidate.compatible)
+  const compatible = installed.find(candidate => candidate.compatible)
+  const explicitMismatch = !compatible && allowVersionMismatch && explicit && checkActive
+    ? installed.find((candidate) => {
+        const idePrerelease = /alpha|beta|rc/i.test(candidate.version)
+        const compilerPrerelease = /alpha|beta|rc/i.test(compilerPackageVersion || compilerVersion)
+        return candidate.version && idePrerelease === compilerPrerelease
+      })
+    : undefined
+  const selected = compatible ?? explicitMismatch
+  const versionMismatchAccepted = Boolean(explicitMismatch)
   let active
   let status = selected ? 'PASS' : 'BLOCKED'
-  let message = selected ? `HBuilderX ${selected.version} matches uni-app compiler ${compilerVersion}` : `uni-app compiler ${compilerVersion} requires a matching HBuilderX release channel`
+  let message = compatible
+    ? `HBuilderX ${selected.version} matches uni-app compiler ${compilerVersion}`
+    : versionMismatchAccepted
+      ? `HBuilderX ${selected.version} is active for explicit runtime validation; uni-app compiler ${compilerVersion} differs`
+      : `uni-app compiler ${compilerVersion} requires a matching HBuilderX release channel`
   if (selected && checkActive) {
     const result = await executor.run(selected.cli, ['version'])
     const output = commandOutput(result).replace(/\u001b\[[0-9;]*m/g, '').trim()
     active = { code: result.code, output, timedOut: result.timedOut }
     // The macOS CLI may return exit 0 while redirecting to another running IDE.
-    if (result.code !== 0 || !matchesHBuilderX(output, compilerVersion, compilerPackageVersion)) {
+    const activeMatches = versionMismatchAccepted
+      ? matchesHBuilderX(output, selected.version)
+      : matchesHBuilderX(output, compilerVersion, compilerPackageVersion)
+    if (result.code !== 0 || !activeMatches) {
       status = 'BLOCKED'
-      message = `HBuilderX CLI cannot reach the matching IDE: ${output || 'no version returned'}`
+      message = `HBuilderX CLI cannot reach the selected IDE version: ${output || 'no version returned'}`
     }
   }
   return makeCheck({ id: 'app.hbuilderx.compiler', target, phase: 'runtime', status, message,
-    repairCommand: status === 'PASS' ? undefined : 'Use the HBuilderX version and release channel matching the compiler; resolve any conflicting existing IDE session',
-    evidence: { compilerVersion, compilerPackageVersion, installed, selected, active } })
+    repairCommand: status === 'PASS' ? undefined : 'Use the newest installed stable HBuilderX; for diagnostic HMR with a compiler mismatch, select its CLI explicitly and pass --allow-hbuilderx-version-mismatch',
+    evidence: { compilerVersion, compilerPackageVersion, installed, selected, active, versionMismatchAccepted } })
 }
 
 // Preparation and runtime checks share the installed-version/channel selector.

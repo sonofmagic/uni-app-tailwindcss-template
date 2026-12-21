@@ -164,6 +164,50 @@ describe('preflight runtime checks', () => {
     }
   })
 
+  it('allows an explicit active stable HBuilderX version mismatch for diagnostic runtime validation', async () => {
+    const check = await checkHBuilderX({
+      source: '/tmp/uni-template',
+      target: 'app-android',
+      cliPath: '/Applications/HBuilderX.app/Contents/MacOS/cli',
+      allowVersionMismatch: true,
+      executor: {
+        async readFile() {
+          return JSON.stringify({ 'uni-app': { compilerVersion: '5.34' }, version: '3.0.0-5030420261029002' })
+        },
+        async exists() { return true },
+        async run(_command: string, args: string[]) {
+          if (args[0] === 'read') return { code: 0, output: '5.39.2026120809\n' }
+          if (args[0] === 'version') return { code: 0, output: '5.39.2026120809\n' }
+          return { code: 1, output: '' }
+        },
+      },
+    })
+    expect(check).toMatchObject({ status: 'PASS', evidence: { compilerVersion: '5.34', versionMismatchAccepted: true } })
+    expect(check.message).toContain('explicit runtime validation')
+    expect(check.evidence.selected).toMatchObject({ version: '5.39.2026120809', compatible: false })
+  })
+
+  it('does not accept a compiler mismatch unless the mismatch override is explicit', async () => {
+    const check = await checkHBuilderX({
+      source: '/tmp/uni-template',
+      target: 'app-ios',
+      cliPath: '/Applications/HBuilderX.app/Contents/MacOS/cli',
+      executor: {
+        async readFile() {
+          return JSON.stringify({ 'uni-app': { compilerVersion: '5.34' }, version: '3.0.0-5030420261029002' })
+        },
+        async exists() { return true },
+        async run(_command: string, args: string[]) {
+          if (args[0] === 'read') return { code: 0, output: '5.39.2026120809\n' }
+          if (args[0] === 'version') return { code: 0, output: '5.39.2026120809\n' }
+          return { code: 1, output: '' }
+        },
+      },
+    })
+    expect(check.status).toBe('BLOCKED')
+    expect(check.evidence.versionMismatchAccepted).toBe(false)
+  })
+
   it('blocks Android when zero or multiple devices are online', async () => {
     const one = await checkAndroidDevice({
       executor: {

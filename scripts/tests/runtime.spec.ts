@@ -98,6 +98,10 @@ describe('HBuilderX identity', () => {
     expect(matchesHBuilderX(version, '5.34', compiler)).toBe(expected)
   })
 
+  it('matches the current uni-app 5.39 compiler with the installed stable HBuilderX release', () => {
+    expect(matchesHBuilderX('5.39.2026120809', '5.39', '3.0.0-5030920261208003')).toBe(true)
+  })
+
   it.each([true, false])('preserves existing IDE sessions and tracks only owned starts: conflict=%s', async (conflict) => {
     const opened: string[] = []
     const owned: string[] = []

@@ -640,7 +640,13 @@ async function preflight(selected) {
   }
   if (selected.includes('mp-weixin')) sharedChecks.push(...await checkWechat({ executor: sharedExecutor, source: cwd, target: 'mp-weixin' }))
   if (selected.some(platform => platform.startsWith('app-'))) {
-    const check = await checkHBuilderX({ executor: sharedExecutor, source: cwd, target: 'app', cliPath: args['hbuilderx-cli'] })
+    const check = await checkHBuilderX({
+      executor: sharedExecutor,
+      source: cwd,
+      target: 'app',
+      cliPath: args['hbuilderx-cli'],
+      allowVersionMismatch: Boolean(args['allow-hbuilderx-version-mismatch']),
+    })
     sharedChecks.push(check)
     selectedHBuilderX = check.evidence.selected?.cli
   }

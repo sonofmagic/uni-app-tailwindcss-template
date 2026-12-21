@@ -32,6 +32,7 @@
     "up:deps": "pnpm -r --include-workspace-root up --latest --interactive \"!@dcloudio/*\" \"!@vue/runtime-core\" \"!@vue/shared\" \"!pinia\" \"!rollup\" \"!vite\" \"!vue\" \"!vue-i18n\"",
     "update:deps": "pnpm run up:deps",
     "up:uni-app": "node scripts/run-template.mjs @default update:uni-app",
+    "update:uni-app": "pnpm run up:uni-app",
     "template": "node scripts/run-template.mjs",
     "templates:matrix": "node scripts/ci-matrix.mjs",
     "test:hmr": "node scripts/run-template-test.mjs @default test:hmr",
